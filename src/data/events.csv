@@ -1,11 +1,29 @@
 date,category,company,titles,links,video,comments
+2026-04-30,Text,xAI,Grok 4.3,https://grok.com;https://docs.x.ai/developers/models/grok-4.3,,1M context; $1.25/$2.50 per 1M tokens; Grok app beta from Apr 17
+2026-04-29,Agent,Anthropic,Claude for Creative Work,https://claude.ai;https://www.anthropic.com/news/claude-for-creative-work,,Connectors for Adobe; Autodesk; Blender; Ableton; Splice; Affinity
+2026-04-23,Text,OpenAI,GPT-5.5,https://chatgpt.com;https://openai.com/index/introducing-gpt-5-5/,https://youtu.be/blGtYq9mL18,
+2026-04-22,Agent,OpenAI,Workspace Agents,https://chatgpt.com;https://openai.com/index/introducing-workspace-agents-in-chatgpt/,https://youtu.be/yyvVUEPSCu0,
+2026-04-21,Image,OpenAI,ChatGPT Images 2.0,https://chatgpt.com;https://openai.com/index/introducing-chatgpt-images-2-0/,https://youtu.be/sWkGomJ3TLI,
+2026-04-18,Computer,Perplexity,Perplexity Personal Computer,https://www.perplexity.ai/personal-computer;https://www.perplexity.ai/hub/blog/personal-computer-is-here,https://youtu.be/f9mjOnznkNA,Max subscribers first; Mac and Mac mini; local files and apps; all Mac users May 7
+2026-04-17,Code,Anthropic,Claude Design,https://claude.ai/design;https://www.anthropic.com/news/claude-design-anthropic-labs,https://youtu.be/t_LBECIQQqs,Anthropic Labs
+2026-04-16,Text,Anthropic,Claude Opus 4.7,https://claude.ai;https://www.anthropic.com/news/introducing-claude-opus-4-7,,
+2026-04-15,Text,Google,Gemini app for Mac,https://gemini.google/mac/;https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/,,Free; macOS 15+; Option + Space shortcut; window sharing
+2026-04-14,Security,OpenAI,GPT-5.4-Cyber,https://openai.com/index/scaling-trusted-access-for-cyber-defense/,,Defensive cybersecurity; vetted access only
+2026-04-09,Agent,Anthropic,Claude Managed Agents,https://claude.com/blog/claude-managed-agents,https://youtu.be/I1BvAHOsjBU,Hosted agent platform; public beta; $0.08/session-hour
+2026-04-08,Text,Meta,Muse Spark,https://www.meta.ai;https://ai.meta.com/blog/introducing-muse-spark-msl/,,Meta Superintelligence Labs; personal superintelligence
+2026-04-07,Security,Anthropic,Claude Mythos Preview,https://www.anthropic.com/glasswing;https://www.anthropic.com/news/project-glasswing,https://youtu.be/INGOC6-LLv0,10T params; cybersecurity; Project Glasswing; not publicly available
+2026-04-04,Text,Google,Gemma 4,https://deepmind.google/models/gemma/gemma-4/;https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/,https://youtu.be/jZVBoFOJK-Q,Open-weight; Apache 2.0; 4 variants; 256K context; multimodal
+2026-04-03,Security,Microsoft,Agent Governance Toolkit,https://github.com/microsoft/agent-governance-toolkit;https://opensource.microsoft.com/blog/2026/04/02/introducing-the-agent-governance-toolkit-open-source-runtime-security-for-ai-agents/,,Open source; MIT license
+2026-04-02,Code,Anysphere,Cursor 3,https://cursor.com;https://cursor.com/blog,https://youtu.be/UxbULt_hCdA,Agent-first workspace
 2026-03-27,Browser,Perplexity,Comet for iOS,https://apps.apple.com/us/app/comet-ai-browser-assistant/id6748622471;https://www.perplexity.ai/hub/blog/meet-comet-for-ios,,
 2026-03-17,Text,OpenAI,GPT-5.4 mini + nano,https://chatgpt.com;https://openai.com/index/introducing-gpt-5-4-mini-and-nano/,,
 2026-03-11,Text,Nvidia,Nemotron 3 Super,https://blogs.nvidia.com/blog/nemotron-3-super-agentic-ai/,,120B open model for agentic AI
 2026-03-10,Text,xAI,Grok 4.20,https://grok.com;https://x.ai/news/grok-4-20,,Exited beta; factuality focus
 2026-03-09,Agent,Microsoft,Copilot Cowork,https://copilot.microsoft.com;https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/,,Built with Anthropic
 2026-03-05,Text,OpenAI,GPT-5.4,https://chatgpt.com;https://openai.com/index/introducing-gpt-5-4/,,1M context; computer use; thinking + pro variants
+2026-02-26,Agent,Microsoft,Copilot Tasks,https://copilot.microsoft.com;https://www.microsoft.com/en-us/microsoft-copilot/blog/2026/02/26/copilot-tasks-from-answers-to-actions/,,Research preview; autonomous background tasks
 2026-02-25,Computer,Perplexity,Perplexity Computer,https://www.perplexity.ai/hub/blog/introducing-perplexity-computer,https://youtu.be/qOsEYyQuxbU,
+2026-02-23,Code,Vercel,Chat SDK,https://github.com/vercel/chat;https://vercel.com/changelog/chat-sdk,,Open source; multi-platform chat agent SDK
 2026-02-19,Text,Google,Gemini 3.1 Pro,https://deepmind.google/models/gemini/pro/,,
 2026-02-18,Music,Google,Lyria 3,https://gemini.google.com/music,https://youtu.be/TD6FPndjhoE,Music Generation
 2026-02-05,Text,Anthropic,Claude Opus 4.6,https://www.anthropic.com/news/claude-opus-4-6,https://youtu.be/dPn3GBI8lII,
