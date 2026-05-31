@@ -1,4 +1,23 @@
 date,category,company,titles,links,video,comments
+2026-05-30,Computer,OpenAI,Codex Computer Use on Windows,https://openai.com/codex/;https://help.openai.com/en/articles/6825453-chatgpt-release-notes,https://youtu.be/MPIAB-8VmCo,Remote control from mobile; usage profiles
+2026-05-29,Agent,Google,Gemini Spark,https://gemini.google.com;https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/,https://youtu.be/wPGH9XOJOHo,24/7 personal agent; beta; US Google AI Ultra; built on Gemini 3.5 + Antigravity
+2026-05-28,Text,Anthropic,Claude Opus 4.8,https://claude.ai;https://www.anthropic.com/news/claude-opus-4-8,https://youtu.be/5HVPeux24WU,$5/$25 per 1M tokens; cheaper fast mode; dynamic workflows in Claude Code
+2026-05-25,Code,xAI,Grok Build,https://grok.com/product/build;https://grok.com/news/grok-build-cli,,Terminal coding agent; early beta; SuperGrok + X Premium Plus; parallel subagents
+2026-05-22,Code,Google,Google Antigravity 2.0,https://antigravity.google;https://antigravity.google/blog/google-io-2026,https://youtu.be/6C0FjHoN3qE,Standalone desktop app; parallel agents; Antigravity CLI replaces Gemini CLI
+2026-05-21,Video,Runway,Runway Aleph 2.0 + Edit Studio,https://app.runwayml.com/generate?mode=edit;https://runway.com/news/introducing-aleph-2-and-edit-studio,https://youtu.be/-lVVZDuEIVs,Edit one frame and it carries through; 30s clips at 1080p; paid plans
+2026-05-20,Text,Google,Gemini 3.5 Flash,https://gemini.google.com;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/,,Default in Gemini app + AI Mode; beats 3.1 Pro on agentic benchmarks
+2026-05-19,Video,Google,Gemini Omni,https://gemini.google.com;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/,https://youtu.be/KUyRq7szZsM,Any input to video; conversational editing; AI Plus + Pro + Ultra; free in YouTube Shorts Remix
+2026-05-18,Code,Anysphere,Cursor Composer 2.5,https://cursor.com;https://cursor.com/blog/composer-2-5,,Built on Kimi K2.5; $0.50/$2.50 per 1M tokens
+2026-05-15,Text,OpenAI,Finances in ChatGPT,https://chatgpt.com;https://openai.com/index/personal-finance-chatgpt/,https://youtu.be/ksfHQLmV-Fg,US Pro first; Plaid; 12K+ institutions; spending + net worth dashboard
+2026-05-14,Code,OpenAI,Codex in the ChatGPT mobile app,https://chatgpt.com;https://openai.com/index/work-with-codex-from-anywhere/,,iOS + Android preview; all plans incl. Free; steer Mac tasks from your phone
+2026-05-13,Agent,Amazon,Alexa for Shopping,https://www.amazon.com;https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant,,Rufus + Alexa+ merged; free with an Amazon account; price history; Buy for Me
+2026-05-11,Code,Anthropic,Claude Code agent view,https://code.claude.com/docs/en/agent-view;https://claude.com/changelog/claude-code-agent-view,https://youtu.be/-INveHwbRz4,Research preview; parallel sessions in one list; claude --bg
+2026-05-08,Agent,Anthropic,Claude for Financial Services,https://claude.ai;https://www.anthropic.com/news/finance-agents,https://youtu.be/foxeK2AXfHQ,10 agent templates; Cowork + Managed Agents; Moody's MCP app
+2026-05-07,Voice,OpenAI,GPT-Realtime-2,https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/,https://youtu.be/JOu8v6CBjkE,GPT-5-class reasoning in voice; GPT-Realtime-Translate; GPT-Realtime-Whisper
+2026-05-06,Agent,OpenAI,ChatGPT for Excel and Google Sheets,https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets;https://openai.com/index/chatgpt-for-excel/,https://youtu.be/sfkyiXvlYL0,GA on all plans; GPT-5.5; Sheets out of beta
+2026-05-05,Text,OpenAI,GPT-5.5 Instant,https://chatgpt.com;https://openai.com/index/gpt-5-5-instant/,,New ChatGPT default; 52.5% fewer hallucinated claims; memory sources
+2026-05-02,Voice,xAI,Custom Voices and Voice Library,https://grok.com;https://x.ai/news/custom-voices-and-voice-library,,Voice cloning; voice catalog management
+2026-05-01,Image,Midjourney,Midjourney V8.1,https://midjourney.com;https://updates.midjourney.com/v8-1-updates/,,Now on Discord + web; sharpness improvements
 2026-04-30,Text,xAI,Grok 4.3,https://grok.com;https://docs.x.ai/developers/models/grok-4.3,,1M context; $1.25/$2.50 per 1M tokens; Grok app beta from Apr 17
 2026-04-29,Agent,Anthropic,Claude for Creative Work,https://claude.ai;https://www.anthropic.com/news/claude-for-creative-work,,Connectors for Adobe; Autodesk; Blender; Ableton; Splice; Affinity
 2026-04-23,Text,OpenAI,GPT-5.5,https://chatgpt.com;https://openai.com/index/introducing-gpt-5-5/,https://youtu.be/blGtYq9mL18,

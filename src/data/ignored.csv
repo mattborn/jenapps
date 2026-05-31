@@ -1,4 +1,39 @@
 date,company,titles,link,reason
+2026-05-31,Nvidia,Cosmos 3,https://blogs.nvidia.com/blog/cosmos-3-physical-ai-open-world-foundation-model/,Niche; physical AI for robotics
+2026-05-29,Microsoft,Copilot Health,https://www.microsoft.com/en-us/microsoft-copilot/blog/2026/05/29/copilot-health-now-in-preview/,US-only preview
+2026-05-29,xAI,Grok Build 0.1 on API,https://grok.com/news/grok-build-0-1,Same model as Grok Build
+2026-05-28,Microsoft,New design for Microsoft 365 Copilot,https://www.microsoft.com/en-us/microsoft-365/blog/2026/05/28/introducing-a-new-design-for-microsoft-365-copilot/,Redesign; rollout unclear
+2026-05-28,Perplexity,Computer comes to Excel + Word + PowerPoint + Outlook,https://www.perplexity.ai/hub/blog/computer-comes-to-word-excel-powerpoint-and-outlook,Just missed; add-ins
+2026-05-28,Pika,Founder Starter Kit,https://pika.art/blog/founder-starter-kit,Skills bundle on Pika MCP
+2026-05-27,Runway,Runway MCP,https://runway.com/news/company-news/mcp,Just missed; connector not a model
+2026-05-26,Dendrite,Strawberry Beta 0.1.0,https://strawberrybrowser.com/updates/beta-0-1-0-updates,Small beta; no video
+2026-05-22,Perplexity,Bumblebee,https://www.perplexity.ai/hub/blog/perplexity-is-open-sourcing-bumblebee,Niche security tool
+2026-05-19,Google,Managed Agents in the Gemini API,https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/,Preview; too many Google rows on I/O day
+2026-05-19,Google,AI Mode,https://blog.google/products-and-platforms/products/search/search-io-2026/,Search box upgrade with no product name
+2026-05-19,Google,Daily Brief,https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/,Smaller; overshadowed by Gemini Spark
+2026-05-18,Amazon,Kiro Web,https://kiro.dev/blog/introducing-kiro-web/,Just missed; preview
+2026-05-18,xAI,Skills in web + iOS + Android,https://grok.com/news/grok-skills,Feature
+2026-05-13,Anthropic,Claude for Small Business,https://www.anthropic.com/news/claude-for-small-business,Just missed; packaging of Cowork
+2026-05-13,Microsoft,Copilot in Edge,https://blogs.windows.com/msedgedev/2026/05/13/new-updates-to-edge-across-desktop-and-mobile/,Low buzz
+2026-05-13,Microsoft,Computer use in Microsoft Copilot Studio,https://techcommunity.microsoft.com/blog/copilot-studio-blog/computer-using-agents-in-microsoft-copilot-studio-are-now-generally-available/4519427,Enterprise GA of a preview feature
+2026-05-13,Runway,Runway Agent,https://runway.com/news/introducing-runway-agent,One per day; Alexa for Shopping was bigger
+2026-05-12,Anthropic,Claude for Legal,https://claude.com/blog/claude-for-the-legal-industry,Just missed; packaging of Cowork
+2026-05-12,Meta,Meta AI voice conversations,https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/,Update to Muse Spark
+2026-05-11,Anthropic,Claude Platform on AWS,https://claude.com/resources/articles/claude-platform-on-aws,Distribution news
+2026-05-07,Perplexity,Personal Computer for Mac,https://www.perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users,Same product as the April 16 row
+2026-05-07,Amazon,Amazon Bedrock AgentCore payments,https://aws.amazon.com/blogs/machine-learning/agents-that-transact-introducing-amazon-bedrock-agentcore-payments-built-with-coinbase-and-stripe/,Developer infrastructure preview
+2026-05-07,Anthropic,Claude for Excel + PowerPoint + Word,https://claude.com/changelog/claude-for-excel-powerpoint-word-generally-available,Add-ins leaving beta
+2026-05-07,OpenAI,GPT-5.5-Cyber,https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber/,Gated preview
+2026-05-06,Anthropic,Claude Managed Agents dreaming + outcomes,https://claude.com/blog/new-in-claude-managed-agents,Feature update; previews only
+2026-05-06,xAI,Connectors in web + iOS + Android,https://grok.com/news/grok-connectors,Feature
+2026-05-06,xAI,Grok Imagine Quality Mode API,https://grok.com/news/grok-imagine-quality-mode,Enterprise API only
+2026-05-05,Amazon,Amazon WorkSpaces for AI agents,https://aws.amazon.com/blogs/aws/modernize-your-workflows-amazon-workspaces-now-gives-ai-agents-their-own-desktop-preview/,Niche enterprise preview
+2026-05-05,Microsoft,Copilot Cowork,https://www.microsoft.com/en-us/microsoft-365/blog/2026/05/05/copilot-cowork-from-conversation-to-action-across-skills-integrations-and-devices/,Mobile not clearly live
+2026-05-05,Perplexity,Computer for Professional Finance,https://www.perplexity.ai/hub/blog/computer-for-professional-finance,Vertical package
+2026-05-04,Perplexity,Computer in Teams,https://www.perplexity.ai/hub/blog/computer-in-teams-is-here,Integration
+2026-05-04,Vercel,deepsec,https://vercel.com/blog/introducing-deepsec-find-and-fix-vulnerabilities-in-your-code-base,Just missed; open source security harness
+2026-05-01,Microsoft,Microsoft Agent 365 + Microsoft 365 E7,https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295,Enterprise GA
+2026-05-01,Pika,Pika MCP,https://youtu.be/cxI2XmXqdqY,Low views; no dated post
 2026-04-30,OpenAI,Advanced Account Security,https://openai.com/index/advanced-account-security/,One per day; Grok 4.3 was bigger
 2026-04-29,Anysphere,Cursor SDK,https://cursor.com/changelog/sdk-release,One per day; Claude for Creative Work was bigger
 2026-04-29,Google,Gemini File Generation,https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/,One per day; Claude for Creative Work was bigger
