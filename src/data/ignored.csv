@@ -1,4 +1,98 @@
 date,company,titles,link,reason
+2026-06-30,OpenAI,GeneBench-Pro,https://openai.com/index/introducing-genebench-pro/,Research benchmark
+2026-06-30,Google,Gemini Omni Flash + Nano Banana 2 Lite,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/,Omni Flash only in preview; day taken by Claude Sonnet 5
+2026-06-30,Google,Gemini Spark for macOS,https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/,Platform expansion; day taken by Claude Sonnet 5
+2026-06-30,Runway,Gemini Omni Flash in Runway,https://runway.com/changelog,Another maker's model
+2026-06-30,Vercel,Vercel Agent public beta,https://vercel.com/changelog/an-expanded-vercel-agent-chat-investigations-and-approved-actions-now-in-public-beta,Features for an existing product
+2026-06-29,Anthropic,Claude in Microsoft Foundry GA,https://claude.com/changelog/claude-in-microsoft-foundry-generally-available,Enterprise channel
+2026-06-29,Anthropic,Claude apps gateway,https://claude.com/changelog/claude-apps-gateway,Enterprise admin feature
+2026-06-29,Meta,Brain2Qwerty,https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/,Research
+2026-06-29,Runway,Seed Audio 1.0 in Runway,https://runway.com/changelog,Another maker's model
+2026-06-29,Runway,MIXI partnership,https://runway.com/news/runway-and-mixi-announce-strategic-partnership,Business deal
+2026-06-29,Superhuman,HeyGen agent in Superhuman Go,https://blog.superhuman.com/superhuman-heygen-turn-content-into-video/,Partner agent; minor
+2026-06-26,OpenAI,GPT-5.6 Sol preview,https://openai.com/index/previewing-gpt-5-6-sol/,Partner preview; public release July 9
+2026-06-26,Anthropic,Higher API rate limits and simpler tiers,https://claude.com/changelog/api-rate-limits-raised,Limits change
+2026-06-26,OpenAI,Personal finance for Plus users and Android,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Expansion of the May launch
+2026-06-25,Google,Google Finance upgrades + Android app,https://blog.google/products-and-platforms/products/search/google-finance-updates-june-2026/,Minor
+2026-06-25,Google,Study notebooks in the Gemini app,https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/,Minor education feature
+2026-06-25,Suno,Spark,https://suno.com/blog/introducing-spark,Artist incubator program
+2026-06-25,Microsoft,Copilot in Excel for Frontier Finance,https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/,Feature update
+2026-06-24,OpenAI,Broadcom Jalapeño inference chip,https://openai.com/index/openai-broadcom-jalapeno-inference-chip/,Hardware
+2026-06-24,OpenAI,GPT-5.5 Instant update,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Model tune-up
+2026-06-24,Perplexity,Computer for Counsel,https://www.perplexity.ai/hub/blog/introducing-computer-for-counsel,Vertical package
+2026-06-23,Meta,Meta Glasses with EssilorLuxottica,https://about.fb.com/news/2026/06/meta-essilorluxottica-partner-launch-meta-glasses/,Hardware partnership
+2026-06-23,Superhuman,Superhuman to Acquire GPTZero,https://blog.superhuman.com/superhuman-to-acquire-gptzero/,Acquisition
+2026-06-22,OpenAI,Daybreak,https://openai.com/index/daybreak-securing-the-world/,Approved defenders only
+2026-06-22,Anthropic,Full Claude Desktop app on AWS + Google Cloud + Microsoft Foundry,https://claude.com/changelog/claude-desktop-on-your-cloud,Enterprise deployment option
+2026-06-22,xAI,/goal in Grok Build,https://grok.com/news/introducing-goal,Feature inside Grok Build
+2026-06-22,Runway,Aleph 2.0 in Figma Weave,https://runway.com/news/aleph-2-in-figma-weave,Partner integration
+2026-06-21,OpenAI,OpenAI to acquire Ona,https://openai.com/index/openai-to-acquire-ona/,Acquisition
+2026-06-19,Dendrite,Strawberry promo video,https://youtu.be/qO9Gv5Zzf9o,Promo video only
+2026-06-18,Anthropic,Claude Code artifacts,https://claude.com/changelog/claude-code-artifacts-beta,Minor feature in beta
+2026-06-18,xAI,Grok for Word,https://grok.com/news/introducing-word-addin,Office add-in; day taken by Codex Record & Replay
+2026-06-18,xAI,Grok on Databricks,https://spacexsi.com/news/grok-databricks,Distribution partnership
+2026-06-18,Runway,Studio,https://runway.com/changelog,Changelog line only; minor
+2026-06-17,Anthropic,Claude Design design systems,https://claude.com/changelog/claude-design-design-systems,Minor feature in beta
+2026-06-17,Google,Google Home Speaker,https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features/,Hardware
+2026-06-17,Google,Streaming speech for Gemini 3.1 Flash TTS,https://aistudio.google.com/docs/changelog,Minor API feature
+2026-06-17,xAI,Grok 4.3 on Amazon Bedrock,https://spacexsi.com/news/grok-amazon-bedrock,Distribution of an existing model
+2026-06-17,Amazon,AWS Quick autonomous agents,https://aws.amazon.com/blogs/machine-learning/get-back-hours-every-day-with-autonomous-agents-in-amazon-quick/,Feature; open only on Plus
+2026-06-17,Amazon,Kiro for iOS,https://kiro.dev/blog/introducing-kiro-for-ios/,Early access preview
+2026-06-17,Amazon,AgentCore harness GA,https://aws.amazon.com/blogs/machine-learning/new-in-amazon-bedrock-agentcore-build-agents-with-broader-knowledge-and-continuous-learning/,Developer infrastructure
+2026-06-17,Amazon,AWS Continuum,https://aws.amazon.com/blogs/security/introducing-aws-continuum-security-at-machine-speed/,Gated preview
+2026-06-17,Vercel,Vercel Connect,https://vercel.com/blog/introducing-vercel-connect,Public beta companion to eve
+2026-06-16,Google,Android 17,https://blog.google/products-and-platforms/platforms/android/android-17-features/,OS release
+2026-06-16,Google,June Pixel Drop,https://blog.google/products-and-platforms/devices/pixel/june-2026-pixel-drop/,Feature roundup
+2026-06-16,xAI,Grok for PowerPoint,https://grok.com/news/introducing-powerpoint-addin,Office add-in; day taken by Grok Imagine Video 1.5
+2026-06-16,Databricks,Genie One,https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents,Enterprise; day taken by Grok Imagine Video 1.5
+2026-06-16,Databricks,Lakebase Search,https://www.databricks.com/blog/announcing-lakebase-search-agent-native-retrieval-built-lakebase-postgres,Database feature in beta
+2026-06-16,Databricks,Agent Bricks summit updates,https://www.databricks.com/blog/agent-bricks-dais-2026,Platform update bundle
+2026-06-15,Anthropic,Sonnet 4 and Opus 4 retired,https://claude.com/changelog/sonnet-4-and-opus-4-retired,Retirement
+2026-06-15,Anthropic,US-only inference for Claude Enterprise,https://claude.com/changelog/us-only-inference-enterprise,Enterprise feature
+2026-06-15,Anthropic,Customer-managed encryption keys for Claude Enterprise,https://claude.com/changelog/customer-managed-keys-claude-enterprise,Enterprise feature
+2026-06-15,xAI,Agent Dashboard in Grok Build,https://grok.com/news/agent-dashboard,Small Grok Build feature
+2026-06-15,xAI,Use Grok in Warp,https://grok.com/news/grok-warp,Third-party integration
+2026-06-12,Anthropic,Edit drafts in place,https://claude.com/changelog/edit-drafts-in-place,Minor feature
+2026-06-12,Google,Information agents in AI Mode,https://9to5google.com/2026/06/12/google-information-agents/,Ultra only; no maker post
+2026-06-11,xAI,Grok Build Plugin Marketplace,https://grok.com/news/grok-plugin-marketplace,Small Grok Build feature
+2026-06-11,Midjourney,V8.1 is now the default model,https://updates.midjourney.com/v8-1-is-now-the-default-model/,Default switch; V8.1 already on May 1
+2026-06-11,Runway,Lionsgate expands partnership,https://runway.com/news/company-news/runway-and-lionsgate-expand-partnership,Business deal
+2026-06-11,Amazon,Alexa+ fully available in Canada,https://www.aboutamazon.com/news/devices/alexa-plus-canada-launch,Regional expansion
+2026-06-11,Perplexity,Deep Research in Perplexity Computer,https://www.perplexity.ai/hub/blog/deep-research-now-in-computer,Upgrade; day taken by Suno Advanced Split
+2026-06-10,xAI,Screen sharing in Grok Voice,https://grok.com/release-notes,Minor feature
+2026-06-10,Amazon,Kiro Pro Max,https://kiro.dev/blog/kiro-pro-max/,Pricing
+2026-06-10,Anomaly,OpenCode v1.17.0,https://github.com/anomalyco/opencode/releases/tag/v1.17.0,Point release
+2026-06-10,Anysphere,Bugbot updates,https://cursor.com/blog/bugbot-updates-june-2026,Performance update
+2026-06-09,Anthropic,Claude Mythos 5,https://www.anthropic.com/news/claude-fable-5-mythos-5,Glasswing partners and select researchers only
+2026-06-09,Anthropic,Claude in Apple's Foundation Models framework,https://claude.com/changelog/claude-in-apple-foundation-models,Developer beta; minor
+2026-06-09,Anthropic,Managed Agents scheduled deployments,https://claude.com/changelog/managed-agents-scheduled-deployments,Minor API feature
+2026-06-09,Google,Generative UI in Search,https://9to5google.com/2026/06/09/google-ai-mode-pro-visuals-free-during-2026-world-cup/,Already on Pro and Ultra; free rollout later
+2026-06-09,Databricks,Databricks Genie app for Slack,https://docs.databricks.com/aws/en/release-notes/product/2026/june,Public preview integration
+2026-06-08,Google,NotebookLM research upgrade,https://blog.google/innovation-and-ai/products/notebooklm/better-research-notebooklm/,No product name
+2026-06-08,Amazon,Alexa for Shopping custom merch design,https://www.aboutamazon.com/news/retail/design-merch-with-ai-alexa-for-shopping,Feature of a May launch
+2026-06-05,Suno,Your Voice Reimagined,https://suno.com/blog/6-tips-for-voices,Tips post
+2026-06-05,Anomaly,OpenCode v1.16.0,https://github.com/anomalyco/opencode/releases/tag/v1.16.0,Point release
+2026-06-04,Meta,Creator Assistant,https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/,Minor creator feature
+2026-06-04,Perplexity,Main Street AI Accelerator,https://www.perplexity.ai/hub/blog/perplexity-computer-for-growing-businesses,Business program
+2026-06-04,Nvidia,Nemotron 3.5 Content Safety,https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety,Small companion model
+2026-06-03,OpenAI,GPT-Rosalind-5.5,https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/,Trusted access only
+2026-06-03,Google,Gemma 4 12B,https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/,New size of Gemma 4
+2026-06-03,Google,Search Console AI opt-out control,https://blog.google/products-and-platforms/products/search/new-controls-website-owners/,UK test for site owners
+2026-06-03,Meta,Meta Business Agent,https://about.fb.com/news/2026/06/meta-business-agent/,Business tool expansion
+2026-06-03,xAI,Grok Imagine 1.5 Preview,https://grok.com/news/grok-imagine-1-5,API preview; GA June 16
+2026-06-03,xAI,Grok Build for all SuperGrok users,https://grok.com/release-notes,Wider access to the May 25 launch
+2026-06-03,Suno,The Next Chapter for Suno,https://suno.com/blog/series-d-announcement,Funding round
+2026-06-03,Perplexity,Personal Computer for Windows,https://www.perplexity.ai/hub/blog/personal-computer-is-coming-to-windows,Waitlist; shipped August 4
+2026-06-02,OpenAI,Sites in Codex,https://learn.chatgpt.com/docs/changelog,Preview; public beta July 9
+2026-06-02,Runway,Aleph 2.0 on Runway Dev,https://docs.dev.runwayml.com/api-details/api_changelog/,API access to a May model
+2026-06-02,Microsoft,MAI Code 1 Flash in GitHub Copilot,https://github.blog/changelog/2026-06-02-mai-code-1-flash-is-now-available-for-github-copilot,Limited rollout
+2026-06-02,Microsoft,MAI Voice 2 + MAI Transcribe-1.5,https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/,No availability given
+2026-06-01,OpenAI,OpenAI frontier models and Codex on AWS,https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws/,Enterprise cloud deal
+2026-06-01,xAI,Composer 2.5 in Grok Build,https://grok.com/news/composer-2-5,Model added to the picker
+2026-06-01,Runway,Cosmos Coalition,https://runway.com/news/introducing-cosmos-coalition,Research coalition
+2026-06-01,Runway,London HQ,https://runway.com/news/runway-opens-london-hq,Business news
+2026-06-01,Nvidia,Alpamayo 2 Super,https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Alpamayo-2-Super-Open-Reasoning-Model-for-Robotaxis/default.aspx,Available this summer
+2026-06-01,Superhuman,Agent Builder,https://superhuman.com/products/whats-new?page=2,Gradual beta; full launch August 12
 2026-05-31,Nvidia,Cosmos 3,https://blogs.nvidia.com/blog/cosmos-3-physical-ai-open-world-foundation-model/,Niche; physical AI for robotics
 2026-05-29,Microsoft,Copilot Health,https://www.microsoft.com/en-us/microsoft-copilot/blog/2026/05/29/copilot-health-now-in-preview/,US-only preview
 2026-05-29,xAI,Grok Build 0.1 on API,https://grok.com/news/grok-build-0-1,Same model as Grok Build
