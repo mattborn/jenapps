@@ -1,4 +1,26 @@
 date,category,company,titles,links,video,comments
+2026-07-31,Code,Anysphere,Cursor on iPad,https://apps.apple.com/app/cursor/id6767085653;https://cursor.com/changelog/ipad,,iPad layout; Apple Pencil markup; full PR review; all paid plans
+2026-07-30,Browser,Google,Gemini Spark Chrome auto browse,https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/,,Spark runs web errands with your signed-in accounts; hands payments back to you; US first
+2026-07-29,Music,Google,Lyria 3.5,http://flowmusic.google/;https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/,,Better musicality + lyrics + vocals; tempo and duration controls; in Google Flow Music
+2026-07-26,Image,Midjourney,Midjourney V8.2,https://www.midjourney.com;https://x.com/midjourney/status/2080781271043911807,,New default model; bolder style; better personalization
+2026-07-25,Voice,Anthropic,Claude voice mode,https://claude.ai;https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode,,Opus and Sonnet in voice; reaches Gmail + Slack; beta for all chat users
+2026-07-24,Text,Anthropic,Claude Opus 5,https://claude.ai;https://www.anthropic.com/news/claude-opus-5,https://youtu.be/4WQd-8d5j4k,Near Fable 5 at half the price; $5/$25 per 1M tokens; 1M context
+2026-07-23,Text,OpenAI,Health in ChatGPT,https://chatgpt.com;https://openai.com/index/health-in-chatgpt/,https://youtu.be/lR58Dge8jE8,Health records + Apple Health; health dashboard; US adults on all plans
+2026-07-22,Security,Anthropic,Claude Security,https://claude.com/product/claude-security;https://claude.com/changelog/claude-security-plugin-beta,,Vulnerability scanning in Claude Code; agents verify findings; drafts patches; beta for all Claude Code users
+2026-07-21,Text,Google,Gemini 3.6 Flash,https://gemini.google.com;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/,https://youtu.be/YSKzyVOQmuA,GA in Gemini app + API; ~17% fewer output tokens than 3.5 Flash; $1.50/$7.50 per 1M tokens; 3.5 Flash-Lite GA same day
+2026-07-16,Files,Google,Gemini Notebook,https://notebooklm.google/;https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/,,NotebookLM renamed; secure cloud computer per notebook; syncs with Gemini app; AI Ultra first
+2026-07-15,Video,Runway,Runway Dev,https://dev.runwayml.com;https://runway.com/news/company-news/introducing-runway-dev,,One API for image + video + audio + character models; Gen-4.5 + Aleph 2.0 + third-party models; real-time Characters
+2026-07-14,Files,Superhuman,Superhuman Docs,https://superhuman.com/docs;https://blog.superhuman.com/superhuman-launches-superhuman-docs/,,Coda rebuilt as Superhuman Docs; new Docs AI assistant; Docs MCP for Claude + ChatGPT + Cursor; native Mac app
+2026-07-13,Image,Meta,Muse Image,https://meta.ai;https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai/,,First MSL image model; #2 on Arena text-to-image; Instagram Stories + WhatsApp; Content Seal watermark
+2026-07-12,Text,Meta,Muse Spark 1.1,https://meta.ai;https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/,,Meta Model API public preview; 1M context; computer use + multi-agent coding; $1.25/$4.25 per 1M tokens
+2026-07-11,Text,SpaceXAI,Grok 4.5,https://spacexsi.com/news/grok-4-5,https://youtu.be/pS6_5PNS8qs,Grok Build + Cursor + API; $2/$6 per 1M tokens; Grok apps from July 22
+2026-07-10,Agent,OpenAI,ChatGPT Work,https://chatgpt.com;https://openai.com/index/chatgpt-for-your-most-ambitious-work/,https://youtu.be/Wq45rvPGNHs,Hours-long tasks across apps + files; new desktop app merges Chat + Work + Codex; ChatGPT Sites in public beta
+2026-07-09,Text,OpenAI,GPT-5.6,https://chatgpt.com;https://openai.com/index/gpt-5-6/,https://youtu.be/-MPGU2a67Ls,Sol + Terra + Luna tiers; ultra mode runs 4 agents in parallel; Sol $5/$30 per 1M tokens
+2026-07-08,Voice,OpenAI,GPT-Live,https://chatgpt.com;https://openai.com/index/introducing-gpt-live/,https://youtu.be/EAN5Cj347PY,New default ChatGPT Voice; listens and speaks at once; mini for Free
+2026-07-07,Agent,Anthropic,Claude Cowork on web and mobile,https://claude.ai;https://claude.com/resources/articles/cowork-web-mobile,https://youtu.be/XNbc2HhL7J4,Sessions keep running with your laptop closed; iOS + Android; beta starting with Max
+2026-07-06,Files,OpenAI,ChatGPT for PowerPoint,https://help.openai.com/articles/20001242;https://help.openai.com/en/articles/6825453-chatgpt-release-notes,,GA on all plans incl. Free; builds and revises decks in a sidebar
+2026-07-02,Text,Anthropic,Claude Desktop on Linux,https://claude.com/changelog/claude-desktop-linux-beta,,Beta
+2026-07-01,Agent,Anthropic,Claude Science,https://claude.com/product/claude-science;https://www.anthropic.com/news/claude-science-ai-workbench,https://youtu.be/idtMsa_1yNk,AI workbench for scientists; beta on Pro + Max + Team + Enterprise; reviewer agent checks citations
 2026-06-30,Text,Anthropic,Claude Sonnet 5,https://claude.ai;https://www.anthropic.com/news/claude-sonnet-5,,Near Opus 4.8; $2/$10 per 1M tokens; 1M context; default for Free and Pro
 2026-06-29,Code,Anysphere,Cursor for iOS,https://apps.apple.com/app/cursor/id6767085653;https://cursor.com/blog/ios-mobile-app,https://youtu.be/ovxL42LkKNg,Public beta on all paid plans; launch cloud agents from your phone; remote control for local agents
 2026-06-27,Code,OpenAI,Codex Remote,https://chatgpt.com/codex;https://help.openai.com/en/articles/6825453-chatgpt-release-notes,,GA on all ChatGPT plans; drive a Mac or Windows host from your phone; DigitalOcean Droplets
@@ -33,7 +55,7 @@ date,category,company,titles,links,video,comments
 2026-05-11,Code,Anthropic,Claude Code agent view,https://code.claude.com/docs/en/agent-view;https://claude.com/changelog/claude-code-agent-view,https://youtu.be/-INveHwbRz4,Research preview; parallel sessions in one list; claude --bg
 2026-05-08,Agent,Anthropic,Claude for Financial Services,https://claude.ai;https://www.anthropic.com/news/finance-agents,https://youtu.be/foxeK2AXfHQ,10 agent templates; Cowork + Managed Agents; Moody's MCP app
 2026-05-07,Voice,OpenAI,GPT-Realtime-2,https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/,https://youtu.be/JOu8v6CBjkE,GPT-5-class reasoning in voice; GPT-Realtime-Translate; GPT-Realtime-Whisper
-2026-05-06,Agent,OpenAI,ChatGPT for Excel and Google Sheets,https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets;https://openai.com/index/chatgpt-for-excel/,https://youtu.be/sfkyiXvlYL0,GA on all plans; GPT-5.5; Sheets out of beta
+2026-05-06,Files,OpenAI,ChatGPT for Excel and Google Sheets,https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets;https://openai.com/index/chatgpt-for-excel/,https://youtu.be/sfkyiXvlYL0,GA on all plans; GPT-5.5; Sheets out of beta
 2026-05-05,Text,OpenAI,GPT-5.5 Instant,https://chatgpt.com;https://openai.com/index/gpt-5-5-instant/,,New ChatGPT default; 52.5% fewer hallucinated claims; memory sources
 2026-05-02,Voice,xAI,Custom Voices and Voice Library,https://grok.com;https://x.ai/news/custom-voices-and-voice-library,,Voice cloning; voice catalog management
 2026-05-01,Image,Midjourney,Midjourney V8.1,https://midjourney.com;https://updates.midjourney.com/v8-1-updates/,,Now on Discord + web; sharpness improvements
@@ -82,7 +104,7 @@ date,category,company,titles,links,video,comments
 2025-11-12,Text,OpenAI,GPT-5.1,https://openai.com/index/gpt-5-1/
 2025-10-29,Code,Anysphere,Cursor 2.0,https://cursor.com/blog/2-0,https://youtu.be/An8IM-kPyms
 2025-10-29,Agent,Superhuman,Superhuman Go,https://superhuman.com/products/go-ai-assistant;https://www.theverge.com/news/808472/grammarly-superhuman-ai-rebrand-relaunch,https://youtu.be/PUAzU57wt88,
-2025-10-23,Text,Microsoft,Mico,https://copilot.microsoft.com/labs;https://www.microsoft.com/en-us/microsoft-copilot/blog/2025/10/23/human-centered-ai/,https://youtu.be/YDk96R_68aA,Clippy is back!
+2025-10-23,Agent,Microsoft,Mico,https://copilot.microsoft.com/labs;https://www.microsoft.com/en-us/microsoft-copilot/blog/2025/10/23/human-centered-ai/,https://youtu.be/YDk96R_68aA,Clippy is back!
 2025-10-21,Browser,OpenAI,ChatGPT Atlas,https://chatgpt.com/atlas;https://openai.com/index/introducing-chatgpt-atlas/,https://www.youtube.com/live/8UWKxJbjriY,
 2025-10-20,Code,Anthropic,Claude Code on the web,https://www.anthropic.com/news/claude-code-on-the-web,https://youtu.be/s-avRazvmLg
 2025-10-17,Voice,OpenAI,GPT-4o Transcribe Diarize,https://platform.openai.com/docs/models/gpt-4o-transcribe-diarize
@@ -92,7 +114,7 @@ date,category,company,titles,links,video,comments
 2025-10-06,Code,OpenAI,Codex,https://openai.com/codex/;https://openai.com/index/codex-now-generally-available/,https://youtu.be/sd21Igx4HtA
 2025-10-02,Browser,Perplexity,Comet,https://www.perplexity.ai/comet;https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide,https://youtu.be/YeldJ4UezDQ
 2025-09-30,Video,OpenAI,Sora 2,https://openai.com/sora/;https://openai.com/index/sora-2/,https://youtu.be/1PaoWKvcJP0
-2025-09-29,Agent,Anthropic,Claude Agent SDK,https://claude.com/solutions/agents;https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk,https://youtu.be/OZ-aLrJ0oVg
+2025-09-29,Code,Anthropic,Claude Agent SDK,https://claude.com/solutions/agents;https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk,https://youtu.be/OZ-aLrJ0oVg
 2025-09-29,Code,Anthropic,Claude Code 2.0,https://www.claude.com/product/claude-code;https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously,https://youtu.be/Yct0MvNtdfU
 2025-09-29,Code,Anthropic,Claude Imagine,https://claude.ai/imagine/;https://www.anthropic.com/news/claude-sonnet-4-5,https://youtu.be/dGiqrsv530Y
 2025-09-29,Text,Anthropic,Claude Sonnet 4.5,https://www.anthropic.com/claude/sonnet;https://www.anthropic.com/news/claude-sonnet-4-5
@@ -147,7 +169,7 @@ date,category,company,titles,links,video,comments
 2023-11-21,Text,Anthropic,Claude 2.1,https://www.anthropic.com/news/claude-2-1
 2023-10-19,Image,OpenAI,Dall-E 3,https://openai.com/index/dall-e-3/;https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise/,https://youtu.be/sqQrN0iZBs0
 2023-09-21,Text,Microsoft,Copilot,https://copilot.microsoft.com;https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/,https://youtu.be/ZtXZV41zQZA,
-2023-07-12,Code,Google,NotebookLM,https://notebooklm.google;https://blog.google/technology/ai/notebooklm-google-ai/
+2023-07-12,Files,Google,NotebookLM,https://notebooklm.google;https://blog.google/technology/ai/notebooklm-google-ai/
 2023-07-11,Text,Anthropic,Claude 2,https://www.anthropic.com/news/claude-2
 2023-03-20,Video,Runway,Runway Gen-2,https://runwayml.com/research/gen-2,https://youtu.be/trXPfpV5iRQ
 2023-05-10,Text,Google,PaLM 2,https://blog.google/technology/ai/google-palm-2-ai-large-language-model/

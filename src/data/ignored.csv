@@ -1,4 +1,56 @@
 date,company,titles,link,reason
+2026-07-31,OpenAI,Retiring the DALL·E GPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Retirement
+2026-07-31,SpaceXAI,Grok Imagine Video 1.5 references + 1080p,https://grok.com/news/grok-imagine-video-1-5-references,Video 1.5 already on June 16
+2026-07-30,OpenAI,GPT-5.6 price cut,https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/,Pricing
+2026-07-29,OpenAI,Sign in with ChatGPT,https://learn.chatgpt.com/docs/changelog,Beta with 6 partners
+2026-07-29,OpenAI,ChatGPT for Academic Researchers,https://help.openai.com/articles/20001406,Application-only program
+2026-07-29,SpaceXAI,Grok Voice 2.0,https://spacexsi.com/news/grok-voice-think-fast-2,API only; day taken by Lyria 3.5
+2026-07-29,Google,Gemini for macOS voice dictation,https://gemini.google/release-notes/,Feature; day taken by Lyria 3.5
+2026-07-28,Anthropic,MCP fifth spec release,https://claude.com/changelog/mcp-2026-07-28,Protocol spec
+2026-07-28,SpaceXAI,Build Mode,https://grok.com/news/grok-build-mode,SuperGrok Heavy beta
+2026-07-28,SpaceXAI,Grok 4.5 in GitHub Copilot,https://spacexsi.com/news/grok-github-copilot,Partner distribution
+2026-07-28,Runway,SAM3 Video Segmentation,https://runway.com/changelog,Built on Meta's SAM3
+2026-07-28,Perplexity,Personal Computer for Windows,https://siliconangle.com/2026/07/28/perplexity-brings-personal-computer-ai-agent-windows/,Max-only rollout; general access August 4
+2026-07-24,Meta,Meta AI Doesn't Just Think It Acts,https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts/,Select markets; no product name; day taken by Claude Opus 5
+2026-07-24,SpaceXAI,Grok in Google Workspace,https://grok.com/news/introducing-google-workspace-addon,Add-on; day taken
+2026-07-23,OpenAI,ChatGPT Voice in Work and Codex on desktop,https://learn.chatgpt.com/docs/changelog,Extends GPT-Live
+2026-07-23,Runway,Runway Media Router,https://docs.dev.runwayml.com/api-details/api_changelog/,Day taken by Health in ChatGPT
+2026-07-23,Runway,Runway Agent Workflows,https://runway.com/changelog,Feature; day taken
+2026-07-23,Databricks,Databricks Runtime 19,https://docs.databricks.com/aws/en/release-notes/product/2026/july,Runtime update
+2026-07-23,Microsoft,MAI Image 2.5 Pro + MAI Voice 2 Flash,https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/,Public preview
+2026-07-22,Anthropic,Anthropic Economic Index connector,https://claude.com/changelog?page=11,Minor connector
+2026-07-22,SpaceXAI,Grok 4.5 in Grok apps,https://grok.com/news/grok-4-5-everywhere,Wider rollout of the July 8 model
+2026-07-22,Google,Gemini Intelligence on Galaxy Z Fold8 + Flip8,https://blog.google/products-and-platforms/platforms/android/galaxy-unpacked-2026/,No ship date in the post
+2026-07-22,Databricks,Priority pay-per-token Foundation Model APIs,https://docs.databricks.com/aws/en/release-notes/product/2026/july,Pricing
+2026-07-21,Anthropic,Claude Cowork Record a skill,https://claude.com/changelog/record-a-skill,Small feature
+2026-07-21,Google,Gemini 3.5 Flash Cyber,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/,Limited-access pilot
+2026-07-21,SpaceXAI,Grok for Outlook,https://grok.com/news/introducing-outlook-addin,Paid add-in
+2026-07-20,SpaceXAI,Grok for Excel,https://grok.com/news/introducing-excel-addin,Small add-in
+2026-07-16,Anthropic,1Password sign-ins for browser tasks,https://claude.com/changelog/1password-for-claude,Small integration
+2026-07-16,Anthropic,Team plans start at two seats,https://claude.com/changelog?page=11,Pricing
+2026-07-16,Google,Gemini Omni in Google Vids,https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars/,Day taken by Gemini Notebook
+2026-07-16,SpaceXAI,Grok Automations,https://grok.com/news/grok-automations,Feature; day taken
+2026-07-16,Google,Connected apps in AI Mode,https://blog.google/products-and-platforms/products/search/connected-apps/,US rollout; low profile
+2026-07-15,SpaceXAI,Grok Build open source,https://grok.com/news/grok-build-open-source,Day taken by Runway Dev
+2026-07-15,Nvidia,Japan Nemotron partner models,https://investor.nvidia.com/news/press-release-details/2026/Japans-Enterprises-and-Startups-Build-Industry-Specialized-AI-With-NVIDIA-Nemotron-Open-Models/default.aspx,Partner news
+2026-07-14,Anthropic,HIPAA self-serve,https://claude.com/changelog/hipaa-self-serve,Admin
+2026-07-14,Google,Google Images home + image generation in AI Overviews,https://blog.google/products-and-platforms/products/search/google-images-25th-anniversary/,Gradual rollout
+2026-07-14,Anthropic,Claude for Teachers,https://www.anthropic.com/news/claude-for-teachers,Access program; packaging of Claude
+2026-07-14,Superhuman,Auto Drafts 2.0,https://connect.superhuman.com/t/changelog-july-2026/61169,Mail feature
+2026-07-13,OpenAI,ChatGPT returns to WhatsApp in the EEA,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Regional return
+2026-07-10,Anthropic,Memory as entries,https://claude.com/changelog/memory-as-entries,Incremental upgrade
+2026-07-09,OpenAI,ChatGPT Sites,https://openai.com/index/chatgpt-for-your-most-ambitious-work/,Covered in the ChatGPT Work row
+2026-07-09,OpenAI,Atlas retired,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Retirement
+2026-07-09,Google,AlphaEvolve on Google Cloud,https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-on-cloud/,Enterprise; day taken
+2026-07-09,Suno,Meet the new Lyrics workflow,https://youtu.be/jfvCgEIRGVE,Short with no dated launch
+2026-07-07,Anthropic,Microsoft 365 connector write tools,https://claude.com/changelog/microsoft-365-connector-write-tools,Connector upgrade
+2026-07-07,Anthropic,Claude Code and Cowork in Claude for Government,https://claude.com/changelog/claude-for-government-desktop-beta,Government only
+2026-07-07,Meta,Muse Video,https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/,Coming soon
+2026-07-06,OpenAI,GPT-5.5 Instant Mini,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Fallback model
+2026-07-02,Runway,Runway Agent Skills,https://runway.com/changelog,Small Agent update
+2026-07-01,Anthropic,Claude Fable 5 redeployed,https://www.anthropic.com/news/redeploying-fable-5,Restoration
+2026-07-01,xAI,Voice Agent Builder,https://grok.com/news/grok-voice-agent-builder,Day taken by Claude Science
+2026-07-01,Vercel,Agent Stack,https://vercel.com/blog/agent-stack,Beta bundle of existing tools
 2026-06-30,OpenAI,GeneBench-Pro,https://openai.com/index/introducing-genebench-pro/,Research benchmark
 2026-06-30,Google,Gemini Omni Flash + Nano Banana 2 Lite,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/,Omni Flash only in preview; day taken by Claude Sonnet 5
 2026-06-30,Google,Gemini Spark for macOS,https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/,Platform expansion; day taken by Claude Sonnet 5
