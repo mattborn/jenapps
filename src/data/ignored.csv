@@ -1,4 +1,58 @@
 date,company,titles,link,reason
+2026-08-31,OpenAI,ChatGPT extension for Edge + Brave + Opera + Vivaldi,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Platform expansion
+2026-08-31,OpenAI,Personalized sticker packs,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-08-31,OpenAI,Live voice on Lock Screen,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-08-29,SpaceXAI,Grok Bot and X,https://grok.com/news/grok-bot-and-x,Small integration
+2026-08-28,Anthropic,Claude for Teachers in schools and districts,https://claude.com/changelog/claude-for-teachers-schools-and-districts,Access program
+2026-08-27,Anthropic,Team plan for scientists,https://claude.com/changelog/team-plan-for-scientists,Pricing program
+2026-08-27,Midjourney,Midjourney V8.2 Edit Model,https://updates.midjourney.com/edit-model-for-v8/,Public test
+2026-08-26,Anthropic,Built-in browser in Cowork,https://claude.com/changelog/cowork-built-in-browser,Feature; day taken by Claude in Chrome
+2026-08-26,OpenAI,Assistants API shutdown,https://developers.openai.com/api/docs/changelog,Retirement
+2026-08-26,SpaceXAI,Grok Bot for more plans,https://grok.com/news/grok-bot-more-plans,Wider access
+2026-08-26,Runway,Wan 3.0 on Runway,https://docs.dev.runwayml.com/api-details/api_changelog/,Third-party model
+2026-08-26,Google,Gemini 3.5 Transcribe,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/,API model; day taken by Claude in Chrome
+2026-08-25,Anthropic,Memory across chat and Cowork,https://claude.com/changelog/memory-across-chat-and-cowork,Feature
+2026-08-25,OpenAI,Webhook-triggered and shared scheduled tasks,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Feature of a June launch
+2026-08-25,OpenAI,Signed-in website tasks in Work,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Feature of a July launch
+2026-08-25,Open WebUI,Open WebUI v0.11.1,https://openwebui.com/blog/v0-11-1-the-model-learns-to-stop-and-ask,Point release
+2026-08-25,Databricks,Genie One for macOS,https://docs.databricks.com/aws/en/genie-one/desktop,Enterprise beta
+2026-08-24,Superhuman,Superhuman Go for Android,https://connect.superhuman.com/t/changelog-august-2026,Platform expansion
+2026-08-24,Perplexity,Computer in Email,https://www.perplexity.ai/changelog/computer-in-email-gpt-5-6-terra-luna-and-grok-4-6,Feature
+2026-08-21,Anthropic,Claude Mythos 5 in Claude Security,https://claude.com/changelog/claude-mythos-5-in-claude-security,Enterprise only
+2026-08-21,OpenAI,GPT-5.6 Sol price cut,https://developers.openai.com/api/docs/changelog,Pricing
+2026-08-20,Anthropic,Claude Python SDK 1.0,https://claude.com/changelog/python-sdk-1-0,SDK milestone
+2026-08-20,Anthropic,Claude Academy,https://claude.com/changelog/claude-academy,Courses
+2026-08-20,Runway,Workflow support in Runway MCP,https://runway.com/changelog,Small integration
+2026-08-20,Runway,Runway Ruby,https://runway.com/changelog,Niche color-grading model
+2026-08-19,Anthropic,Computer use tool GA,https://claude.com/changelog/computer-use-generally-available,Out of beta; on the timeline since 2024
+2026-08-19,Anthropic,Browser use tool,https://claude.com/changelog/browser-use-tool,Developer tool
+2026-08-19,Anthropic,Files API and Skills API out of beta,https://claude.com/changelog/files-and-skills-apis-out-of-beta,Out of beta
+2026-08-19,SpaceXAI,Grok Build on web and mobile,https://grok.com/news/grok-build-for-everyone,Wider access to the May 25 launch
+2026-08-19,Google,Gemini student offer + study notebooks on mobile,https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/,Promo + platform expansion
+2026-08-19,OpenAI,GitLab in Codex cloud,https://learn.chatgpt.com/docs/changelog,Small integration
+2026-08-18,Pika,Pika Music,https://pika.art/blog/pika-music,Day taken by Gemini in Chrome on Android
+2026-08-17,Anysphere,Cursor Origin,https://cursor.com/changelog/origin-code-hosting,Early beta
+2026-08-15,Dendrite,Strawberry feature update,https://strawberrybrowser.com/updates/feature-update-2026-08-15,Feature update
+2026-08-14,OpenAI,Interactive quizzes,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature; day taken by ChatGPT for Linux
+2026-08-14,SpaceXAI,Grok 4.6 in GitHub Copilot,https://spacexsi.com/news/grok-4-6-github-copilot,Partner availability
+2026-08-14,Freebuff,Freebuff Product Hunt relaunch,https://www.producthunt.com/products/freebuff-2/launches/freebuff-2,Relaunch of a February product
+2026-08-13,OpenAI,Computer History for macOS,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Pro + Business + Enterprise; off by default
+2026-08-13,OpenAI,Google Drive in Library,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small integration
+2026-08-13,OpenAI,Ultrafast mode for GPT-5.6 Sol,https://developers.openai.com/api/docs/changelog,Limited preview
+2026-08-12,Suno,Global partnership with BMG,https://suno.com/blog/suno-partnership-bmg,Partnership
+2026-08-12,Microsoft,MAI Thinking 1,https://microsoft.ai/news/introducing-mai-thinking-1/,Public preview; day taken by Grok 4.6
+2026-08-11,Runway,Projects + Brand Kits in Runway Agent,https://runway.com/changelog,Feature of a June launch
+2026-08-11,Nvidia,NVIDIA Nemotron 3.5 Lightning,https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/,Small model; day taken by Grok Bot
+2026-08-11,Microsoft,MAI-Code-1.1-Flash in GitHub Copilot,https://github.com/changelog/2026-08-11-mai-code-1-1-flash-available-in-github-copilot/,Model update
+2026-08-10,OpenAI,Restaurant reservations,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-08-10,Suno,Downloads policy and Terms of Service update,https://suno.com/blog/suno-updates-tos,Policy change
+2026-08-07,OpenAI,GPT-5.6 Cyber + Daybreak,https://developers.openai.com/api/docs/changelog,Approval-only access
+2026-08-07,Anomaly,OpenCode v1.18.15,https://github.com/anomalyco/opencode/releases/tag/v1.18.15,Point release
+2026-08-06,Anthropic,Claude Code self-hosted environments,https://claude.com/changelog/claude-code-self-hosted-environments,Enterprise deployment option
+2026-08-06,OpenAI,GPT-5.6 Luna default for Free and Go,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Default model change
+2026-08-05,Anthropic,Claude Opus 4.1 retired,https://claude.com/changelog/claude-opus-4-1-retired,Retirement
+2026-08-05,Meta,Muse Spark 1.2,https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2,Ships inside Muse Code
+2026-08-04,Amazon,Kiro Crew,https://kiro.dev/blog/introducing-kiro-crew/,Day taken by Perplexity Personal Computer for Windows
 2026-07-31,OpenAI,Retiring the DALL·E GPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Retirement
 2026-07-31,SpaceXAI,Grok Imagine Video 1.5 references + 1080p,https://grok.com/news/grok-imagine-video-1-5-references,Video 1.5 already on June 16
 2026-07-30,OpenAI,GPT-5.6 price cut,https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/,Pricing

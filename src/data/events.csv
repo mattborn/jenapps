@@ -1,4 +1,18 @@
 date,category,company,titles,links,video,comments
+2026-08-27,Video,Google,Gemini Omni 1.1 Flash,https://gemini.google.com;https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/,,Scenes up to 40s; start + end frames; 4K upscale; Gemini API + Flow + Gemini app
+2026-08-26,Browser,Anthropic,Claude in Chrome,https://claude.com/chrome;https://claude.com/changelog/claude-in-chrome-generally-available,,Out of beta on every paid plan; acts on its own across tabs; safety classifier checks each action
+2026-08-18,Browser,Google,Gemini in Chrome on Android,https://www.google.com/chrome/;https://blog.google/products-and-platforms/products/chrome/gemini-in-chrome-android-auto-browse/,,All US Android users; auto browse for AI Pro + Ultra; Calendar + Keep + Nano Banana
+2026-08-16,Agent,Superhuman,Superhuman Go 1.0,https://go.superhuman.com;https://blog.superhuman.com/go-1-0/,,Custom agents that run on a schedule or as you type; new Go app for Mac + Windows + iOS + Slack; free app + chat
+2026-08-15,Music,Suno,Suno Studio 2.0,https://suno.com/studio;https://suno.com/blog/studio-2,https://youtu.be/GZHp3WFc9Ps,MIDI import + record + edit; built-in wavetable synth; chat bar builds instruments and plugins; Premier plan
+2026-08-14,Text,OpenAI,ChatGPT for Linux,https://chatgpt.com;https://help.openai.com/en/articles/6825453-chatgpt-release-notes,,Public preview worldwide; ChatGPT + Codex; Ubuntu + Debian + Fedora
+2026-08-13,Text,Google,Gemini 3.7 Flash,https://aistudio.google.com;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/,https://youtu.be/9_PtOVH2FPE,Most capable Flash for coding + agents; three weeks after 3.6 Flash; intro price half of 3.6 Flash
+2026-08-12,Text,SpaceXAI,Grok 4.6,https://grok.com;https://spacexsi.com/news/grok-4-6,,Built for long-running agents + multistep work; $2/$6 per 1M tokens; Grok Build + Cursor + API
+2026-08-11,Agent,SpaceXAI,Grok Bot,https://grok.com/product/bot;https://grok.com/news/introducing-grok-bot,https://youtu.be/F1_0Lkp16Rc,Always-on agents with their own cloud computer; works inside your tools; beta on macOS + iOS; SuperGrok + Cursor Pro
+2026-08-10,Text,Meta,Muse Glimmer,https://huggingface.co/meta-models/Muse-Glimmer-30B;https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model,,Open weights under Apache 2.0; 30B; text + image input; built for local agents
+2026-08-07,Image,SpaceXAI,Grok Imagine Image 2.0,https://grok.com/imagine;https://grok.com/news/grok-imagine-image-2,,New Quality Mode in Grok apps + API; precise edits; up to 5 reference images
+2026-08-06,Code,Vercel,v0 API,https://v0.app/docs/api;https://vercel.com/blog/introducing-the-new-v0-api,,Headless access to the v0 app-building agent; builds + runs + fixes apps in a Vercel Sandbox; live preview URLs; GA
+2026-08-05,Code,Meta,Muse Code,https://dev.meta.ai;https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2,,Terminal coding agent in beta; persistent background subagents; runs on new Muse Spark 1.2; macOS + Linux
+2026-08-04,Computer,Perplexity,Personal Computer for Windows,https://www.perplexity.ai/hub/products/computer-for-windows;https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council,,Windows 10 + 11; Pro + Max + Enterprise; reads and edits local files + Word + Excel
 2026-07-31,Code,Anysphere,Cursor on iPad,https://apps.apple.com/app/cursor/id6767085653;https://cursor.com/changelog/ipad,,iPad layout; Apple Pencil markup; full PR review; all paid plans
 2026-07-30,Browser,Google,Gemini Spark Chrome auto browse,https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/,,Spark runs web errands with your signed-in accounts; hands payments back to you; US first
 2026-07-29,Music,Google,Lyria 3.5,http://flowmusic.google/;https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/,,Better musicality + lyrics + vocals; tempo and duration controls; in Google Flow Music
@@ -124,7 +138,7 @@ date,category,company,titles,links,video,comments
 2025-09-25,Music,Suno,Suno Studio,https://suno.com/blog/suno-studio,https://youtu.be/1lmRm6XUisY,
 2025-09-11,Music,Udio,Udio Voices,https://www.udio.com;https://help.udio.com/en/articles/12055317-voices,https://youtu.be/BDr995Rlk8k
 2025-08-18,Code,Google,Opal,https://opal.google,https://youtu.be/E0hrcDO3Noc
-2025-08-17,Image,Google,Nano Banana;Gemini 2.5 Flash Image,https://aistudio.google.com/models/gemini-2-5-flash-image;https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/,https://youtu.be/UTdfxFyOQTI
+2025-08-17,Image,Google,Nano Banana,https://aistudio.google.com/models/gemini-2-5-flash-image;https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/,https://youtu.be/UTdfxFyOQTI,aka Gemini 2.5 Flash Image
 2025-08-07,Text,OpenAI,GPT-5,https://openai.com/gpt-5/;https://openai.com/index/introducing-gpt-5/,https://youtu.be/boJG84Jcf-4,
 2025-07-28,Browser,Microsoft,Copilot in Edge,https://aka.ms/copilot-mode;https://blogs.windows.com/msedgedev/2025/10/23/meet-copilot-mode-in-edge-your-ai-browser/,https://youtu.be/CLH8gU--YBU,
 2025-07-25,Video,Runway,Runway Aleph,https://runwayml.com/research/introducing-runway-aleph,https://youtu.be/KUHx-2uz_qI

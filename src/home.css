@@ -129,10 +129,6 @@
   gap: 1rem;
 }
 
-.aka {
-  color: var(--color-half);
-}
-
 .watch-icon {
   color: var(--color-half);
   margin-left: auto;

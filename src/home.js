@@ -56,21 +56,14 @@ const formatHeaderDate = dateStr =>
 const createTitle = (titles, link) => {
   const title = document.createElement('div')
   title.className = 'title'
-  const titleParts = titles.split(';')
   if (link) {
     const anchor = document.createElement('a')
     anchor.href = link
     anchor.target = '_blank'
-    anchor.textContent = titleParts[0]
+    anchor.textContent = titles
     title.appendChild(anchor)
   } else {
-    title.textContent = titleParts[0]
-  }
-  if (titleParts[1]) {
-    const aka = document.createElement('span')
-    aka.className = 'aka'
-    aka.textContent = ` ${titleParts[1]}`
-    title.appendChild(aka)
+    title.textContent = titles
   }
   return title
 }
