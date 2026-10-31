@@ -1,4 +1,139 @@
 date,company,titles,link,reason
+2026-10-30,Anthropic,Max 20x renamed Ultra + idle compaction desktop + block outside edits,https://claude.com/changelog/ultra-plan,Rename / small features
+2026-10-30,OpenAI,GPT-6 Rosalind,https://developers.openai.com/api/docs/changelog,Trusted-access program only for approved life sciences orgs
+2026-10-30,OpenAI,Account switching on iOS and Android,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-10-30,Google,Gemini API Computer Use tool GA,https://aistudio.google.com/docs/changelog,Preview to GA of existing tool
+2026-10-30,Microsoft,Copilot Home + Autopilot,https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-microsoft-copilot--october-2026/4568528,Home Frontier in Oct + worldwide in Nov; Autopilot Frontier in Nov; Code not covered
+2026-10-29,Google,Gemini files,http://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html,Unnamed feature of the Gemini app
+2026-10-29,Anthropic,Usage and Cost Analytics API + Haiku 5.5 in selector + desktop local network,https://claude.com/changelog/usage-cost-analytics-api,Beta / small features
+2026-10-29,OpenAI,More Work and Codex usage on Pro,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Pricing/limits change
+2026-10-29,Google,Gemini in Slides edits entire presentations,http://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html,Small feature; extended rollout
+2026-10-29,Suno,Chat in Suno Studio,https://suno.com/blog/studio-chat-assistant,Not new; explainer post for the Studio chat bar that shipped with Studio 2.0 on 2026-08-13 per release notes
+2026-10-29,Suno,Suno Studio updates,https://suno.com/release-notes,Small feature; clip info panel + fine pitch + track hide
+2026-10-29,Amazon,Alexa+ in Japan,https://www.aboutamazon.com/news/devices/alexa-plus-international-launch,Early Access rollout in one country; expansion not a new product
+2026-10-29,Amazon,Alexa for Shopping,https://www.aboutamazon.com/news/retail/alexa-for-shopping-new-capabilities,100+ new capabilities for an existing assistant; feature update
+2026-10-29,Databricks,Real-Time Mode for Spark Declarative Pipelines GA,https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks,Data pipeline GA; not an AI launch big enough for a day
+2026-10-29,Microsoft,Microsoft Copilot for finance,https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/,Finance skills + plugins; accounting in Frontier only; enterprise plugin bundle
+2026-10-28,Anthropic,Smart reports + in-app surveys + pooled budgets + Legal artifacts + 128 MB requests,https://claude.com/changelog/smart-reports-generally-available,Enterprise admin features / small features
+2026-10-28,OpenAI,Texting your dot,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Beta; Pro US only
+2026-10-28,OpenAI,API credits for ChatGPT subscribers,https://developers.openai.com/api/docs/changelog,Pricing change
+2026-10-28,Google,Immersive explorations in the Gemini app,http://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html,Small feature
+2026-10-28,Meta,University partnerships,https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs/,Research partnership not a launch
+2026-10-28,Runway,Runway Dev plugin,https://docs.dev.runwayml.com/changelog,Small feature of Runway Dev (already 07-15); plugin + MCP + skills for Codex/Cursor/Grok Bot/Claude Code; generates no media
+2026-10-28,Runway,Use 3D models in generations,https://runway.com/changelog,Small feature; Pro+ only; 3D model creation via third-party Tripo
+2026-10-28,Suno,Suno MCP (beta),https://suno.com/release-notes,Beta; connects Suno to Claude + ChatGPT via MCP; early access sign-up
+2026-10-27,Anthropic,Financial Advisors connectors + GSA discount,https://claude.com/changelog/financial-advisors-11-connectors,Vertical package / pricing
+2026-10-27,OpenAI,iCloud Mail and Calendar plugins,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-10-27,Google,Genie 4,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/,Trusted testers only; Ultra + API coming soon
+2026-10-27,Google,Gemini API CLI,https://aistudio.google.com/docs/changelog,Beta
+2026-10-27,Meta,Muse in Singapore,https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/,Regional expansion of Muse agent
+2026-10-27,SpaceXSI,Your next sales teammate should be a Grok Bot,https://grok.com/news/grok-bot-sales,Internal use-case story (Team Bots already out 09-28); nothing new shipped
+2026-10-27,Anomaly,OpenCode v2.2.0,https://github.com/anomalyco/opencode/releases/tag/v2.2.0,First 2.x GitHub release but only a point update; desktop plugins experimental
+2026-10-26,Anthropic,ultrathink xhigh turn + Nonprofits plugin + Tag skills analytics,https://claude.com/changelog/claude-code-ultrathink,Small features / vertical package
+2026-10-26,Anthropic,S-1 filing for IPO,https://www.anthropic.com/news/s1-sec,Corporate news not a launch
+2026-10-26,Runway,Discoverable Projects,https://runway.com/changelog,Small workspace sharing feature
+2026-10-26,Runway,Workflows guides,https://docs.dev.runwayml.com/changelog,Docs only
+2026-10-23,Anthropic,Unified Claude GA,https://claude.com/changelog/unified-claude-enterprise-generally-available,Enterprise-only; chat + Cowork in one
+2026-10-23,OpenAI,Scheduled automations in Agents API,https://developers.openai.com/api/docs/changelog,Small API feature
+2026-10-23,Google,Gemini Notebook connected app,http://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html,Small feature
+2026-10-23,Suno,Updates for Suno on iOS,https://suno.com/release-notes,Small feature; AirPlay + iPhone Duo screen
+2026-10-23,Amazon,AWS Continuum for code vulnerabilities,https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/,GA date only in press; two US regions
+2026-10-23,Nvidia,NVIDIA Nemotron 3.5 Bolt E4B 4GB,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB,Small 4GB edge model post-trained from Gemma 4 E4B; too small for a day
+2026-10-22,Anthropic,Claude Models on Google Cloud,https://claude.com/changelog/claude-models-on-google-cloud,Platform expansion
+2026-10-22,Anthropic,Agent Skills donated to Agentic AI Foundation,https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation,Governance not a launch
+2026-10-22,SpaceXSI,SpaceX Super Intelligence Partner Network,https://spacexsi.com/news/partnernetworkannouncement,Partner/business program not a product; 130+ early-access partners; apply at spacexsi.com/partners
+2026-10-21,Anthropic,Claude Duet,https://claude.com/changelog/claude-duet-research-preview,Research preview by waitlist
+2026-10-21,Anthropic,Claude Security continuous scanning,https://claude.com/changelog/claude-security-continuous-scanning,Beta; feature of existing product
+2026-10-21,Anthropic,API version 2026-10-21 + new SDK majors,https://claude.com/changelog/api-version-2026-10-21,API versioning + SDK major versions; small dev feature
+2026-10-21,OpenAI,MoMo payments in Vietnam,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Payments
+2026-10-21,Google,Docs Live in Google Docs on mobile,http://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html,Small feature
+2026-10-21,Runway,Seedance 2.5 MOV output,https://docs.dev.runwayml.com/changelog,Small feature on third-party model
+2026-10-21,Databricks,Genie Code tasks in Lakeflow Jobs GA,https://docs.databricks.com/aws/en/release-notes/product/2026/october,Feature GA inside Jobs; small
+2026-10-21,Dendrite,Strawberry feature update,https://strawberrybrowser.com/updates/feature-update-2026-10-21,Feature update
+2026-10-20,Anthropic,Inference hooks GA,https://claude.com/changelog/inference-hooks-out-of-beta,Enterprise-only small feature
+2026-10-20,OpenAI,Locked chats,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-10-20,OpenAI,Remix a Site,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-10-20,OpenAI,12-hour prompt caching,https://developers.openai.com/api/docs/changelog,Pricing/API feature
+2026-10-20,SpaceXSI,Using Grok Bot to detect and respond to incidents,https://grok.com/news/incident-sweep,Internal use-case story; nothing new shipped
+2026-10-19,Google,Gemini in Sheets BigQuery analysis + Sites publishing + Sheets on iOS,http://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html,Small features
+2026-10-19,Freebuff,Codecane v1.0.420-beta.173 to beta.185,https://github.com/CodebuffAI/freebuff/releases,Staging pre-releases Oct 19 + 21 marked for internal testing; not a public launch
+2026-10-19,Perplexity,Decisions API (pplx-decider v1.2) + SPACE open source,https://www.perplexity.ai/changelog/ultrafast-computer-models-decisions-api-and-connector-controls,V1.2 model update + open-sourced sandbox; dev items too small for a day
+2026-10-19,Perplexity,Gemini 4 Argon in Computer,https://www.perplexity.ai/changelog/ultrafast-computer-models-decisions-api-and-connector-controls,Third-party model added to picker; belongs to Google not Perplexity
+2026-10-19,Vercel,Connect Slack to v0,https://v0.app/changelog,Small v0 feature
+2026-10-16,OpenAI,GPT-6 Pro update,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Update to existing model (faster + parallel agents); Pro only
+2026-10-16,OpenAI,Prompt-to-voice + nine GPT-Live voices (API),https://developers.openai.com/api/docs/changelog,Small API feature
+2026-10-16,OpenAI,Sandbox document tools + Agents API Ultrafast,https://developers.openai.com/api/docs/changelog,Small API feature
+2026-10-16,Anysphere,Cloud Agent Canvases and Environments,https://cursor.com/changelog/cloud-agent-canvases-and-environments,Incremental cloud agent features; Environments API in beta
+2026-10-16,Open WebUI,Open WebUI and NVIDIA RTX Spark,https://openwebui.com/blog/open-webui-and-nvidia-rtx-spark,Partner/hardware blog post not an Open WebUI launch
+2026-10-16,Pika,Pika in ChatGPT,https://pika.art/blog/pika-chatgpt-plugin,Plugin not a new product: 40+ Pika apps + 100+ models inside ChatGPT web and desktop; 10-16 already taken so it would need 10-18 if kept
+2026-10-15,OpenAI,GPT-Live-1.1,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Voice model update; day taken by Muse Spark Open
+2026-10-15,Anthropic,Fast mode for Opus 5.5 leaves research preview,https://claude.com/changelog/fast-mode-opus-5-5-leaves-research-preview,Wider access to existing feature
+2026-10-15,OpenAI,Rosalind Academic Plan applications,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Program/pricing
+2026-10-15,OpenAI,Site limits removed,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Limits change
+2026-10-15,Google,Gmail Live for paid Workspace,http://workspaceupdates.googleblog.com/2026/10/gmail-live-is-rolling-out-to-paid-Workspace-users.html,Wider access of existing product
+2026-10-15,Suno,Collaboration on Suno,https://suno.com/release-notes,Small feature; shareable Workspaces (Pro + Premier) + shareable custom models (Premier)
+2026-10-15,Vercel,Vercel Drives,https://vercel.com/changelog/vercel-drives-is-now-generally-available,Storage feature inside Vercel Sandbox; day taken by Muse Spark Open
+2026-10-15,Databricks,Genie Migrate GA,https://docs.databricks.com/aws/en/release-notes/product/2026/october,SQL conversion tool GA; niche migration feature
+2026-10-15,Microsoft,Microsoft Copilot for legal,https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246,20+ legal skills GA for Copilot customers; plugin bundle for enterprise not a new product
+2026-10-15,Nvidia,NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF,Same-day sibling of Super VL; native 2-bit local model for RTX PCs + DGX Spark; fold into Super VL comments if wanted
+2026-10-15,Superhuman,Agent Orchestration at Scale (Go),https://blog.superhuman.com/superhuman-go-scaling-agent-orchestration/,Engineering post on routing; no launch
+2026-10-15,Vercel,Vercel Daemons,https://vercel.com/changelog/vercel-daemons-is-now-in-public-beta,Public beta only
+2026-10-15,Vercel,Python on Vercel,https://vercel.com/changelog/python-on-vercel-is-now-generally-available,GA but a runtime not an AI release
+2026-10-15,Vercel,Vercel Token Pass,https://vercel.com/get/token-pass,Early access for Pro teams + pricing product
+2026-10-14,Anthropic,OpenTelemetry export,https://claude.com/changelog/opentelemetry-export-beta,Beta
+2026-10-14,Anthropic,Network secrets + idle compaction + Claude Tag in Slack Connect,https://claude.com/changelog/network-secrets-for-claude-code,Small features
+2026-10-14,OpenAI,GPT-5.5 retirement in Codex,https://learn.chatgpt.com/docs/changelog,Retirement
+2026-10-14,Meta,Muse models for health data science,https://ai.meta.com/blog/accelerating-scientific-research-in-health-data-science-with-muse-models,Research use case not a launch
+2026-10-14,Open WebUI,Open WebUI v0.12.1,https://openwebui.com/blog/v0-12-1-channel-apps-avatars-in-standard-calls,Point release (Channel Apps + avatars in Standard calls)
+2026-10-14,TypeSafe,Jev 1.14,https://typesafe.ai/blog/jev-1-14,Point update to Jev (already on timeline 09-20); shipped as jev-preview with experimental danger zone headers (images + box + 262k long context); changelog https://docs.typesafe.ai/changelog.md
+2026-10-13,Google,Google Antigravity in the Gemini macOS app,https://gemini.google/release-notes/,Feature of existing app; rides with Argon day
+2026-10-13,Google,Gemini Customize menu + 40 connected apps,https://gemini.google/release-notes/,Small feature
+2026-10-13,Google,Google AI Studio personal Android apps via Play,https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/,Feature; select markets incl US 18+
+2026-10-13,Google,Skills in the Gemini app rollout,http://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html,Already on timeline 09-30; Workspace skills delayed to Nov 9
+2026-10-13,Anysphere,Origin App Marketplace,https://cursor.com/changelog/origin-app-marketplace,Marketplace of 20+ partner integrations opened to submissions; not a launch big enough for a day
+2026-10-12,Google,Gmail AI Inbox for paid Workspace,http://workspaceupdates.googleblog.com/2026/10/gmails-ai-inbox-is-rolling-out-to-paid-Workspace-users.html,Wider access of existing product
+2026-10-12,SpaceXSI,The X Subscription,https://grok.com/news/x-subscription,Pricing/bundle change: one plan for Grok + Grok Bot + Cursor + X Premium (Free/$8/$30/$100/$200); new customers day one + global over next few days; existing subscribers switch later; borderline only if Jenny wants big plan news
+2026-10-10,Open WebUI,Open WebUI v0.12.0,https://github.com/open-webui/open-webui/releases/tag/v0.12.0,Minor version of a self-hosted chat UI; realtime voice rides an OpenAI model; day taken by Playground
+2026-10-09,Anthropic,Managed Agents dynamic workflows,https://claude.com/changelog/managed-agents-dynamic-workflows-beta,Beta
+2026-10-09,OpenAI,Composer predictions in Codex,https://learn.chatgpt.com/docs/changelog,Beta; Pro only
+2026-10-09,Runway,Project Credit Caps,https://runway.com/changelog,Enterprise-only admin control
+2026-10-09,Databricks,Code execution in Genie One,https://docs.databricks.com/aws/en/ai-bi/release-notes/2026,Beta only
+2026-10-09,Superhuman,Superhuman Go proactive AI Detector + AI Rewriter,https://blog.superhuman.com/grammarlys-writing-agents-become-proactive-with-go/,Small feature update to two existing Grammarly writing agents; post never says GA or names plans
+2026-10-09,TypeSafe,Series A,https://typesafe.ai/blog/series-ai,Funding only (a16z led); no product launch
+2026-10-08,Anthropic,Claude Dashboards + Claude Motion,https://claude.com/resources/articles/dashboards-and-motion,Beta (Dashboards paid plans + Motion Team/Enterprise)
+2026-10-08,Anthropic,OSS Scanner,https://claude.com/changelog/oss-scanner,Opt-in free security scans for open-source projects; program not a product launch
+2026-10-08,Anthropic,Anthropic Cyber Mission,https://www.anthropic.com/news/anthropic-cyber-mission,Program umbrella; CIDP limited to founding partners
+2026-10-08,Anthropic,Unified Claude beta,https://claude.com/changelog/unified-claude-enterprise-beta,Beta for Team + Enterprise
+2026-10-08,OpenAI,GPT-6.1 Sol Ultrafast,https://learn.chatgpt.com/docs/changelog,Speed mode for existing model; Pro 500 + Enterprise/Edu
+2026-10-08,Midjourney,Midjourney Thinking Mode,https://updates.midjourney.com/testing-thinking-mode/,Alpha test only on alpha.midjourney.com; Rerun (Thinking) on V8.2 jobs; may widen later (releasebot.io/updates/midjourney + magica.com/news/midjourney-thinking-mode-image-generation)
+2026-10-08,Midjourney,Midjourney shared folders,https://updates.midjourney.com/alpha-changelog-10-7-26/,Alpha-only small feature; collaborator + viewer roles; link sharing
+2026-10-08,Suno,Suno Studio improvements,https://suno.com/release-notes,Small feature; timing + clip stretching + fade curves
+2026-10-08,Dendrite,Strawberry feature update,https://strawberrybrowser.com/updates/feature-update-2026-10-08,Feature update
+2026-10-08,Freebuff,Command Code alternative + Conductor alternatives + Claude Code bill posts,https://freebuff.com/blog/free-conductor-parallel-coding-agents-alternative-freebuff,SEO comparison posts only; no product launched
+2026-10-07,Anthropic,SDK browser + computer use tool loop,https://claude.com/changelog/sdk-browser-computer-use-classes,Beta
+2026-10-07,Anthropic,Monthly API credits for Max + Ultra + Team,https://claude.com/changelog/monthly-api-credits-max-team,Pricing/plan perk
+2026-10-07,Anthropic,Sonnet 5.5 cache read price cut,https://claude.com/changelog/sonnet-5-5-cache-read-price-cut,Pricing change
+2026-10-07,Microsoft,Windows hybrid intelligence,https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/,Strategy post; Copilot hybrid features rolling out in coming months; dev tooling experimental preview
+2026-10-07,Superhuman,Barney,https://blog.superhuman.com/barney-threat-hunter-ai-agent/,Internal security-team threat-hunting agent; not a customer product
+2026-10-06,Anthropic,Claude for Google Workspace,https://claude.com/changelog/claude-for-google-workspace-beta,Public beta
+2026-10-06,OpenAI,Audio uploads in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
+2026-10-06,OpenAI,Decisions API beta + usage tier simplification,https://developers.openai.com/api/docs/changelog,Beta (GA row kept 10-22); tiers = pricing
+2026-10-06,Google,EmbeddingGemma 2,https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/,Open 740M embedding model; small dev release
+2026-10-06,Google,Google Flow Music plugins,https://blog.google/innovation-and-ai/models-and-research/google-labs/create-music-production-plugins-google-flow/,Small feature: export Spaces as VST3/AU plugins
+2026-10-06,Anysphere,Remote control for local agents,https://cursor.com/changelog/remote-control-local-agents,Small iOS app feature; Enterprise needs admin enable
+2026-10-05,Anthropic,HIPAA for local Claude Code + Cowork,https://claude.com/changelog/hipaa-claude-code-cowork-local,Enterprise compliance
+2026-10-05,OpenAI,HIPAA support flow,https://developers.openai.com/api/docs/changelog,Enterprise admin feature
+2026-10-05,Suno,Albums,https://suno.com/release-notes,Small feature; publish songs as an album
+2026-10-02,Anthropic,Claude Tag group DMs,https://claude.com/changelog/claude-tag-group-dms,Small feature
+2026-10-02,OpenAI,Finances for Free and Go,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Wider access to existing feature
+2026-10-02,Midjourney,Alpha Changelog 10/1/26,https://updates.midjourney.com/alpha-changelog-10-1-26/,Alpha-only small fixes; style previews + per-folder default params + larger create images (welcome.ai cites it)
+2026-10-02,Runway,Seedance 2.5 Draft Mode in Agent,https://runway.com/changelog,Small feature on third-party model
+2026-10-02,SpaceXSI,grok-voice-transcribe-1.0 end of life,https://docs.grok.com/docs/release-notes,Retirement routed to Voice Transcribe 2.0 (already on timeline 09-18)
+2026-10-01,OpenAI,New ways to shop + multi-page scan,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small features
+2026-10-01,Meta,Ray-Ban Meta (Gen 3) in India,https://about.fb.com/news/2026/10/announcing-ranveer-singh-as-brand-ambassador-for-ray-ban-and-ray-ban-meta-in-india-along-with-exciting-new-updates-to-our-ai-glasses/,Regional expansion of existing glasses; Ray-Ban Meta Audio + Muse on glasses only coming soon
+2026-10-01,Runway,OpenAI Dots x Runway,https://runway.com/changelog,Integration of Runway into OpenAI Dots; distribution not a new Runway product
+2026-10-01,Suno,Suno Speech (beta),https://suno.com/blog/introducing-speech-beta,Beta (labeled beta in release notes + blog; open to everyone on mobile + web but no GA in October); voice + music together in one track
+2026-10-01,Dendrite,Strawberry feature update,https://strawberrybrowser.com/updates/feature-update-2026-10-01,Feature update
 2026-09-30,Anthropic,Claude Sonnet 4.5 retirement notice,https://claude.com/changelog?page=8,Deprecation notice
 2026-09-30,Google,Gemini 4 Argon,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/,Preview for cyber defenders via Fairwind only; Gemini app rollout Oct 13 per release notes
 2026-09-30,Microsoft,HydraFusion in VS Code and the GitHub Copilot app,https://github.com/changelog/2026-09-30-hydrafusion-in-vs-code-and-the-github-copilot-app/,Listed in Sept changelog index but entry page 404s; unverified; feature inside existing apps
