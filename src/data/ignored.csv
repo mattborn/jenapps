@@ -1,4 +1,145 @@
 date,company,titles,link,reason
+2026-11-30,Runway,Real-Time Interactive Video Generation,https://dl.acm.org/doi/full/10.1145/3829334.3849472,research paper
+2026-11-30,Amazon,Kiro Crew shared crews for teams,https://kiro.dev/blog/crew-for-teams/,Team-sharing feature of the August Kiro Crew (already ignored); GA status not stated; day 30 not empty
+2026-11-30,Amazon,AWS Quick updates (Quick Docs + industry catalog + voice mode),https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work,All preview or planned (Docs Dec preview; Sheets + Slides Jan 2027); nothing GA
+2026-11-30,Amazon,Kiro Memory Across Devices,https://kiro.dev/changelog/ide/memory-sync-in-kiro-ide/,Feature update in IDE 1.6.2 + CLI 3.8.0
+2026-11-30,Nvidia,NVIDIA Alpamayo 2 Edge Robotics,https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics,HF upload 11-30 ahead of Dec 1 announcement; robotics/AV not a timeline category
+2026-11-26,Dendrite,Strawberry 1.1,https://strawberrybrowser.com/updates/strawberry-1-1,Point release a month after 1.0; rebuilt core + ad blocker + Chrome extensions
+2026-11-25,Runway,New Developer Portal navigation,https://docs.dev.runwayml.com/changelog,small UI change
+2026-11-24,Anthropic,Install Claude artifacts as apps,https://claude.com/changelog/install-claude-artifacts-as-apps,Beta; rolling out on Claude Desktop Mac + Windows
+2026-11-24,Anthropic,MCP elicitation + MCP servers deliver skills,https://claude.com/changelog/mcp-elicitation,Small platform features
+2026-11-24,OpenAI,Healthcare model configurations + chat-latest update,https://developers.openai.com/api/docs/changelog,vertical API config + snapshot pointer
+2026-11-24,Google,Workspace MCP servers + Workspace CLI,https://workspaceupdates.googleblog.com/2026/11/,enterprise/admin GA for Workspace orgs
+2026-11-24,Runway,Project Controls,https://runway.com/changelog,enterprise-only admin feature
+2026-11-24,Dendrite,Strawberry CLI for Claude Code,https://strawberrybrowser.com/blog/claude-code-signed-in-browser,Dev tool add-on; runs Claude Code + Codex + Cursor in signed-in profile; too small
+2026-11-24,Nvidia,NVIDIA Cosmos 3 (local run guide),https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/,how-to post only; Cosmos 3 launched 2026-05-31
+2026-11-24,Perplexity,Multiagent + Perplexity Chrome extension,https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension,bundle of updates; Multiagent Max-only Computer effort level; extension brings existing Computer into Chrome; no launch video
+2026-11-23,Anthropic,Claude Ship,https://claude.com/changelog/claude-ship-unblocks-pull-requests,Beta; PR Steward + Claude Approvals in public beta for Team + Enterprise; Code Review part already on timeline 10-17
+2026-11-23,Anthropic,Enterprise Frontier Safeguards,https://claude.com/changelog/enterprise-frontier-safeguards-is-now-available-in-beta,Enterprise-only public beta
+2026-11-23,OpenAI,GPT-6.2 in the Chat tab,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,rollout of the Nov 17 GPT-6.2 line
+2026-11-23,OpenAI,Codex app 26.1120 + Codex CLI 0.171.0/0.172.0,https://learn.chatgpt.com/docs/changelog,point releases (CSV preview + remote control + GPT-6.2 in catalogs)
+2026-11-23,Meta,Muse in the UK,https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/,Regional expansion of Muse agent; also global rollout post same day
+2026-11-23,Meta,Muse rolling out worldwide,https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/,Wider access of existing Muse; no countries named
+2026-11-23,Runway,Hunyuan 3D 3.1 Pro + Trellis 2 on Runway Dev,https://docs.dev.runwayml.com/changelog,third-party models
+2026-11-23,Anomaly,OpenCode 2.4,https://github.com/anomalyco/opencode/releases/tag/v2.4.0,minor release; built-in desktop browser + automations (timer/cron/MCP events) + generate_video tool + new TUI look; no launch post or video; below the bar (2.0 already holds 10-11)
+2026-11-23,Freebuff,FreeCode: Introducing Freebuff,https://freebuff.com/blog,SEO/positioning post not a launch; Freebuff itself launched 2026-02-12 (Introducing Freebuff post)
+2026-11-21,OpenAI,OpenAI Ruby SDK 1.0,https://developers.openai.com/api/docs/changelog,SDK version bump
+2026-11-20,Anthropic,Computer use for Team and Enterprise,https://claude.com/changelog/computer-use-beta-team-enterprise,Beta; wider access to existing feature
+2026-11-20,Anthropic,Claude for iOS new look,https://claude.com/changelog/claude-for-ios-design-refresh,Redesign of existing app
+2026-11-20,Anthropic,Plugins page,https://claude.com/changelog/plugins-page,Small UI consolidation
+2026-11-20,OpenAI,ChatGPT Space for Plus,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,wider access of existing product
+2026-11-20,OpenAI,MedChemBench,https://openai.com/index/introducing-medchembench/,research benchmark
+2026-11-20,Meta,3D models in Muse Code,https://dev.meta.ai/resources/blog/build-3d-models-with-muse-code,Small feature of existing Muse Code; text/image to textured 3D models on all plans
+2026-11-20,Runway,Minimax H3 Image + Tripo H3.1 on Runway Dev,https://runway.com/changelog,third-party models
+2026-11-20,Runway,Workspace members endpoint,https://docs.dev.runwayml.com/changelog,small feature
+2026-11-20,SpaceXSI,Grok Build Desktop 3.31,https://grok.com/product/build/changelog,Incremental desktop features (team Project sharing + task lists + agent resume)
+2026-11-20,SpaceXSI,Grok Build Desktop 3.31,https://grok.com/product/build/changelog#desktop-v3.31,point release; team Project sharing + resumable local agents
+2026-11-19,Anthropic,Design and Slides on Claude Desktop with third-party providers,https://claude.com/changelog/design-and-slides-in-claude-desktop-beta,Beta; platform expansion
+2026-11-19,OpenAI,GPT-Live-1.1 in API + standby,https://developers.openai.com/api/docs/changelog,model update to existing voice model; OpenAI video for 1.1 dated 2026-10-15 so not new in Nov
+2026-11-19,OpenAI,New mobile experience + Health expansion,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,redesign for limited Pro group + platform expansion
+2026-11-19,Runway,Ideogram 4.6,https://runway.com/changelog,third-party model
+2026-11-19,SpaceXSI,grok-build-0.1 end of life,https://docs.grok.com/docs/release-notes,Model retirement
+2026-11-19,Pika,GPT 2.5 Sunburst in Pika,https://pricingsaas.com/companies/pika/diffs/2026D323,third-party image model added; small feature; tracker source only
+2026-11-19,Superhuman,Go platform SDK,https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant,only GA item from Assembly; dev SDK for building Go agents; not big enough and 11-19 is not an empty day
+2026-11-19,Superhuman,Superhuman Go personal AI assistant,https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant,announced at Assembly; rolling out over the next few months with early access only; 20+ partner agents rolling out over weeks; Mail features in beta with GA early 2027
+2026-11-18,OpenAI,Live Dictation + Accounting plugin,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small feature + vertical plugin
+2026-11-18,Google,Stitch Loop,https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/,Labs experiment; waitlist only
+2026-11-18,Meta,Loblaw retail partner for Muse,https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/,Partner connector; small feature
+2026-11-18,Runway,3D Model Generation in MCP,https://runway.com/changelog,small feature; wider access of existing 3D gen
+2026-11-18,Runway,Google Display + Performance Max in Runway Ads,https://runway.com/changelog,small feature of Runway Ads
+2026-11-18,Runway,Request tags (API),https://docs.dev.runwayml.com/changelog,small feature
+2026-11-18,Databricks,Genie Code CLI GA,https://docs.databricks.com/aws/en/release-notes/product/2026/november,Terminal coding agent out of beta (CLI beta was a separate tool from Agent Bricks CLI); GA is a billing/management change; 11-18 taken by Genie 4; blog push came Dec 10
+2026-11-18,Nvidia,NVIDIA Nemotron 3.5 Bolt E2B,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB,HF repo created 11-18 but model card release date is 12/4/2026; small edge SLM; no announcement
+2026-11-18,Open WebUI,Terminals,https://openwebui.com/blog/introducing-terminals,add-on sandbox computers for Open WebUI; needs v0.13.4; free personal only and orgs need an Enterprise License; not a major release
+2026-11-18,Pika,Pika Enact,https://pika.art/blog/pika-enact,research preview unavailable for consumer use; enterprise contact only
+2026-11-18,Vercel,Vercel X,https://vercel.com/blog/vercel-x,Founder accelerator applications not a product release
+2026-11-17,Anthropic,Claude for Outlook,https://claude.com/changelog/claude-for-outlook-generally-available,Add-in leaving beta; precedent: Claude for Excel + PowerPoint + Word GA was ignored 05-07; no video or blog
+2026-11-17,Anthropic,Linked billing,https://claude.com/changelog/linked-billing-beta,Beta; billing feature
+2026-11-17,OpenAI,ChatGPT for Sales,https://openai.com/index/introducing-chatgpt-for-sales/,vertical package of plugins + existing tools
+2026-11-17,OpenAI,Background completion windows,https://developers.openai.com/api/docs/changelog,public beta; pricing option
+2026-11-17,Google,Gemini 3.5 Transcribe voice editing,https://aistudio.google.com/docs/changelog,small API feature
+2026-11-17,Google,Gemini data classification in Google Drive,https://workspaceupdates.googleblog.com/2026/11/,enterprise-only admin feature
+2026-11-17,Meta,Muse in Australia,https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/,Regional expansion of Muse agent
+2026-11-17,Midjourney,Midjourney Edit Model style inputs,https://alphasignal.ai/news/midjourney-s-edit-model-now-applies-reusable-style-controls-to-existing-images,small feature: Edit model now takes Moodboards + Style Codes + Style References (V8.1/V8.2); official source x.com/midjourney/status/2122738136342282735 not readable
+2026-11-17,Runway,Kling 4.0 Image,https://runway.com/changelog,third-party model
+2026-11-17,SpaceXSI,Grok Build for iOS 1.19.0,https://grok.com/product/build/changelog,Small iOS app features
+2026-11-17,Microsoft,MAI Code 2,https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/,New model live in GitHub Copilot same day but no GA label; Flash is limited-access preview in Foundry; one of seven MAI models in a single Ignite batch
+2026-11-17,Microsoft,MAI Image 2.7,https://microsoft.ai/news/introducing-mai-image-2-7/,In Foundry; incremental over MAI Image 2.5 (June row); no GA label
+2026-11-17,Microsoft,Copilot Code + Autopilot,https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/,Code GA only in the coming weeks (December per coverage); Autopilot + Workspaces Frontier only
+2026-11-17,Microsoft,MAI Realtime 1,https://microsoft.ai/news/introducing-mai-realtime-1/,Only in MAI Labs + interest waitlist
+2026-11-17,Open WebUI,Open WebUI v0.13.4,https://github.com/open-webui/open-webui/releases/tag/v0.13.4,patch release; blog post Nov 19 https://openwebui.com/blog/v0-13-4-ai-that-does-the-work-not-just-answers
+2026-11-16,OpenAI,Computer-use agents for healthcare,https://openai.com/index/advancing-computer-use-for-healthcare-teams/,vertical package of existing computer use
+2026-11-16,OpenAI,ChatGPT for Clinicians clinical search + plugins,https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/,vertical package
+2026-11-16,OpenAI,OpenAI CSAM Image Classifier,https://developers.openai.com/api/docs/changelog,approved organizations only
+2026-11-16,OpenAI,Broadening access to AI for scientists,https://openai.com/index/expanding-chatgpt-for-academic-researchers/,access expansion (judged from title + listing; post not read)
+2026-11-16,Meta,Direct,https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/,Messaging app test in Türkiye + Thailand; not an AI product
+2026-11-16,SpaceXSI,Building an accounting team with Grok Bot,https://grok.com/news/grok-bot-accounting,Internal use-case story; nothing new shipped
+2026-11-16,Dendrite,Strawberry feature update,https://strawberrybrowser.com/updates/feature-update-2026-11-16,Feature update
+2026-11-15,Pika,Pika Team plans,https://pricingsaas.com/companies/pika/diffs/2026D321,pricing/plan change; tracker source only
+2026-11-13,OpenAI,ChatGPT Wallet,https://openai.com/index/introducing-chatgpt-wallet/,gradual rollout in dots to US Pro 18+ only; feature of dots
+2026-11-13,Runway,Ad Director in Runway MCP for ChatGPT,https://runway.com/changelog,small feature of existing Runway MCP; MCP page does not mention it
+2026-11-13,Runway,LTX Alphagen,https://runway.com/changelog,third-party model
+2026-11-13,Suno,Suno Bridge (beta),https://suno.com/blog/introducing-bridge,beta; Premier only; Ableton Live 12 on Mac only (maker video https://youtu.be/w0jgwmAObd0 published 11-13)
+2026-11-13,Anomaly,OpenCode 2.3,https://github.com/anomalyco/opencode/releases/tag/v2.3.0,minor release; background subagents by default + quieter transcripts; small features
+2026-11-13,SpaceXSI,Security incident update,https://cursor.com/blog/security-incident-update,company notice not a launch
+2026-11-13,Nvidia,NVIDIA Nemotron 3.5 Rerank 1B,https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16,HF-only reranker drop; too small
+2026-11-12,Anthropic,Claude Meetings,https://claude.com/changelog/claude-meetings-beta,Beta on Team + Enterprise; joins Google Meet calls; has maker video https://youtu.be/YUYeHMsqbmY (2026-11-12)
+2026-11-12,Anthropic,Claude Code Code Mode,https://claude.com/changelog/claude-code-code-mode,Experimental opt-in; off by default
+2026-11-12,Anthropic,Claude for Manufacturing,https://claude.com/changelog/claude-for-manufacturing,Vertical package
+2026-11-12,Anthropic,Unified Claude on Team plans,https://claude.com/changelog/unified-claude-team-plans,Wider access to existing product
+2026-11-12,Anthropic,Self-hosted Claude Managed Agents,https://claude.com/resources/articles/self-hosted-claude-managed-agents,Enterprise deployment option for existing product
+2026-11-12,Google,Gemini 4 Hydrogen in Search,https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/,same launch as Gemini 4 Hydrogen; folded into its line
+2026-11-12,Runway,Seedance 2.5 Flash,https://runway.com/changelog,third-party model
+2026-11-12,Freebuff,Freebuff vs Claude Code/Codex/Cursor/etc comparison series,https://freebuff.com/blog,marketing comparison posts (Nov 7-24) no product release
+2026-11-12,Vercel,Workflow SDK 5,https://vercel.com/blog/workflow-sdk-5,SDK version bump; not big enough for a day
+2026-11-11,Google,Gemini Decision 1 + Decisions API,https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/,niche dev classifier model (scores yes/no + choice + rubric questions; zero output tokens); release stage not stated; v1beta
+2026-11-11,Google,Gemini Live on Apple CarPlay,https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/,platform expansion of existing Gemini Live
+2026-11-11,Google,AlphaGenome 2,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/,research model
+2026-11-11,Runway,Custom voices for text to speech (API) + Seedance 2.5 4K,https://docs.dev.runwayml.com/changelog,small features on third-party models
+2026-11-10,Anthropic,Claude Sheets,https://claude.com/changelog/claude-sheets-beta,Beta on all paid plans
+2026-11-10,Anthropic,Claude Whiteboards,https://claude.com/changelog/claude-whiteboards-beta,Beta on all paid plans
+2026-11-10,Anthropic,Interactive connectors open the whole tool,https://claude.com/changelog/interactive-connectors-full-tool,GA but a feature of existing connectors; depends on each connector
+2026-11-10,Anthropic,Anthropic IPO roadshow + pricing + close (11-10 / 11-18 / 11-20),https://www.anthropic.com/news/ipo-close,Corporate news not a launch
+2026-11-10,OpenAI,Businesses in ChatGPT (Business Hub + Business Agents),https://openai.com/index/introducing-businesses-chatgpt/,beta per OpenAI post; Business Agents US ecommerce only at launch
+2026-11-10,Google,November Pixel Drop (Gemini Intelligence + Rambler),https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/,device feature drop; Pixel 10 only
+2026-11-10,Runway,Gemini Omni 1.2 Flash + Seedream 5.5 + Seedream 5.5 Layers,https://runway.com/changelog,third-party models
+2026-11-10,Runway,Eleven v4 Turbo + Seedream 5 Pro Layers on Runway Dev,https://docs.dev.runwayml.com/changelog,third-party models
+2026-11-10,SpaceXSI,Cursor Projects multiplayer,https://cursor.com/blog/projects-multiplayer,beta rollout to all users; feature update to Projects (Sept) not GA
+2026-11-10,Vercel,Run DeepSec in v0,https://v0.app/changelog,Small v0 feature
+2026-11-09,Anthropic,Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,Same model as Fable 5.2; limited to vetted orgs; folded into Fable 5.2 line
+2026-11-09,Anthropic,Fast mode for Claude Fable 5.2,https://claude.com/changelog/fast-mode-fable-5-2,Speed option of the Fable 5.2 launch
+2026-11-09,OpenAI,ChatGPT Enterprise in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace/,distribution/enterprise channel; nothing new ships
+2026-11-09,Runway,GPT Image 2.6 on Runway MCP,https://runway.com/changelog,third-party model
+2026-11-09,SpaceXSI,Grok Build web week of Nov 9,https://grok.com/product/build/changelog,Small cloud agent admin features (MCP allowlists + per-environment secrets + default PRs)
+2026-11-09,SpaceXSI,Origin week of Nov 9,https://grok.com/product/build/changelog,Small Git hosting features
+2026-11-09,Meta,Muse Ember,https://research.meta.ai/blog/muse-ember,Smallest + cheapest Muse model; day taken by Claude Fable 5.2
+2026-11-09,Amazon,AgentCore Runtime V2,https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/,Infra version bump; too small for a day
+2026-11-09,Databricks,Genie Ontology + Genie Search GA,https://docs.databricks.com/aws/en/release-notes/product/2026/november,Enterprise context layer + org search GA; platform features not consumer launches
+2026-11-09,Databricks,Databricks Genie app for Slack + Microsoft Teams GA,https://docs.databricks.com/aws/en/release-notes/product/2026/november,Integration GA; small
+2026-11-09,Databricks,Lakewatch,https://docs.databricks.com/aws/en/release-notes/product/2026/november,Beta only
+2026-11-06,Anthropic,Claude Code MCP tasks + denyInsteadOfPrompting,https://claude.com/changelog/claude-code-mcp-tasks,Small Claude Code features
+2026-11-06,Google,Antigravity Remote Agents + Voice Mode,https://9to5google.com/2026/11/06/google-antigravity-remote-agents-voice-mode/,small features in existing app; press only
+2026-11-06,Meta,Specialized models for Muse and Meta AI,https://research.meta.ai/blog/specialized-models-for-muse-and-metaai,Unnamed model upgrade trained with Muse Wonder learnings; rolling out; could fold into Muse Spaces comment
+2026-11-06,Suno,Daily Song Challenge,https://suno.com/release-notes,small feature; daily prompt on mobile apps
+2026-11-06,SpaceXSI,Cursor Voice Chat,https://cursor.com/changelog/voice-chat,feature not a product; realtime voice calls with agents in Agents Window + IDE + web + iOS; runs on Grok Voice (already on timeline 10-14); no plan limit stated
+2026-11-06,Microsoft,@GitHub in Slack and Teams,https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available/,GA but an integration; too small for a day
+2026-11-06,Perplexity,fully local Computer on Mac + Voice mode,https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode,feature updates in a changelog roundup; no plan or GA detail
+2026-11-05,Anthropic,Personal Finance in Claude,https://claude.com/changelog/personal-finance-beta,Beta
+2026-11-05,Anthropic,Security center + Centralized management,https://claude.com/changelog/enterprise-security-center,Enterprise-only betas
+2026-11-05,OpenAI,GPT-6 Cyber,https://openai.com/index/introducing-gpt-6-cyber/,trusted access only for select approved Daybreak Red customers
+2026-11-05,Runway,Seedance 2.5 Draft Mode,https://runway.com/changelog,third-party model feature
+2026-11-05,Runway,Kling 4.0 Flash + GPT Image 2.6 Flare/Sunburst + Gemini Omni 1.2 Flash on Runway Dev,https://docs.dev.runwayml.com/changelog,third-party models
+2026-11-05,SpaceXSI,Cursor Live Apps,https://cursor.com/changelog/build-live-apps,Cloud agents build + host + share web apps; feature of Cursor cloud agents; day taken by Gemini Omni 1.2 Flash
+2026-11-04,Anthropic,Claude Marketplace new partners,https://claude.com/changelog/marketplace-new-partners,Partner listings; ships nothing new
+2026-11-04,Google,Gemini 3.8 TTS voice remixing,https://aistudio.google.com/docs/changelog,small API feature
+2026-11-04,Suno,MIDI in Create,https://suno.com/blog/MIDI-in-create,small feature; start a song from a .mid file; Pro + Premier only
+2026-11-04,Vercel,Vercel Schedules,https://vercel.com/blog/introducing-vercel-schedules,Public beta only
+2026-11-03,Runway,Runway Characters (57B real-time serving paper),https://arxiv.org/abs/2611.05642,research paper
+2026-11-03,Open WebUI,Open WebUI v0.13.0,https://github.com/open-webui/open-webui/releases/tag/v0.13.0,minor version (tabbed workspace + Desktop computer-use tab + Browser tab + multi-model sub-agents); only a major release counts; blog post Nov 4 https://openwebui.com/blog/v0-13-0-your-model-gets-a-computer
+2026-11-03,Superhuman,Email Assistant by Superhuman Mail,https://blog.superhuman.com/introducing-email-assistant/,strongest candidate and on an empty day; brings Superhuman Mail Auto Labels + Auto Drafts + Auto Reminders + Auto Archive into Gmail and Outlook; post gives no GA or beta status and teams go through sales; extends Mail rather than a new flagship
+2026-11-02,OpenAI,Outbound SIP calling for GPT-Live,https://developers.openai.com/api/docs/changelog,small API feature
+2026-11-02,SpaceXSI,Giving every team a data scientist with Grok Bot,https://grok.com/news/data-bot,Internal use-case story (Data Bot is an internal Team Bot); nothing new shipped
+2026-11-02,Vercel,Vercel Security Review,https://vercel.com/blog/vercel-security-review,Public beta only; Pro + Enterprise; feature inside Vercel Agent
 2026-10-30,Anthropic,Max 20x renamed Ultra + idle compaction desktop + block outside edits,https://claude.com/changelog/ultra-plan,Rename / small features
 2026-10-30,OpenAI,GPT-6 Rosalind,https://developers.openai.com/api/docs/changelog,Trusted-access program only for approved life sciences orgs
 2026-10-30,OpenAI,Account switching on iOS and Android,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,Small feature
