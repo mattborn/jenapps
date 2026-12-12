@@ -1,4 +1,121 @@
 date,company,titles,link,reason
+2026-12-11,Databricks,Instructed-Retriever-2,https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data,Search model now running inside Genie Agents + Genie One; not sold on its own; research-style post with no GA label
+2026-12-10,Databricks,Genie Code CLI GA blog,https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai,Blog push for a GA already logged in ignored.csv on 2026-11-18; local coding agent for Databricks users; not a new launch
+2026-12-10,Databricks,Genie for Industries (Genie for Financial Services),https://docs.databricks.com/aws/en/release-notes/product/2026/december,GA of industry Context Engines for Genie; enterprise vertical package; 12-10 taken by Claude Duet
+2026-12-10,Freebuff,Buffy blog post batch (Meet Buffy + 16 comparison/guide posts),https://freebuff.com/blog,same launch; maker blog posts landed Dec 10 but Product Hunt launch post by Freebuff team is Dec 8
+2026-12-10,Microsoft,Work with Word + Excel and PowerPoint files in the GitHub Copilot app,https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/,Feature add to existing app; not day-worthy
+2026-12-10,Microsoft,Image generation in GitHub Copilot GA,https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/,Feature GA; small
+2026-12-10,Microsoft,GitHub Desktop 4.0,https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/,Copilot-assisted commits; minor dev tool update
+2026-12-10,Perplexity,Browser in the Agent API,https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api,Chromium browser tool for Agent API; dev feature; availability not stated
+2026-12-10,Vercel,HappyWan and HappyWan Prime on AI Gateway,https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway,Third party model added to AI Gateway; not a Vercel launch
+2026-12-10,Anthropic,Project tags Admin API + batch tracing,https://platform.claude.com/docs/en/release-notes/overview,API beta + small dev features
+2026-12-10,Google,Gemini app plugins,https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html,small feature (bundles of connected apps + skills; 3 plugins); Workspace Updates blog only
+2026-12-10,Google,New connected apps in Gemini,https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/,small feature (any.do + Read AI + GoDaddy + Calm etc)
+2026-12-10,Google,Gemini in Chrome skills updates,https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/,small features in existing product
+2026-12-10,Google,SynthID Detector updates + Verify AI API,https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/,small feature; Verify AI API is a Cloud enterprise API
+2026-12-10,Google,Intelligent eyewear (Gentle Monster + Warby Parker),https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/,hardware on sale; US + Korea
+2026-12-10,Google,Search Live visual responses,https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/,part of Gemini 4 Live launch; rolling out over weeks
+2026-12-10,Meta,Muse for Small Business in Australia,https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/,Regional expansion of a vertical package (Muse for Small Business post dated 2026-09-29); Xero + Shopify + Canva + HubSpot connectors
+2026-12-10,SpaceXSI,IDC MarketScape Leader + Total Economic Impact of Grok Build,https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies,Analyst reports (Dec 7 + Dec 10); nothing shipped
+2026-12-09,Anomaly,OpenCode v2.5.0,https://github.com/anomalyco/opencode/releases/tag/v2.5.0,point release; pooled remote MCP connections + Copilot Auto tiers + server-wide Home search; no launch post or video; well below the bar (2.0 holds 10-11)
+2026-12-09,Perplexity,Multiplayer Teammates,https://www.perplexity.ai/hub/blog/multiplayer-teammates,shared Projects with colleagues + Teammates; Max web and Enterprise only; broader access in coming weeks
+2026-12-09,Anthropic,Async tools,https://claude.com/changelog/async-tools-keep-claude-working,small API feature (GA on Messages API; beta in Managed Agents)
+2026-12-09,Anthropic,Explore,https://claude.com/changelog/explore-is-now-in-beta,beta (video https://youtu.be/fUFePz0A2bs posted 12-09)
+2026-12-09,Anthropic,Security Center,https://claude.com/changelog/security-center-is-generally-available,enterprise-only admin feature
+2026-12-09,Anthropic,Unified Claude with customer-managed encryption keys,https://claude.com/changelog/unified-claude-works-with-cmek,enterprise-only
+2026-12-09,Anthropic,Auto mode for custom tools in Claude Managed Agents,https://claude.com/changelog/auto-mode-for-custom-tools,beta; small feature
+2026-12-09,Anthropic,IP Allowlist API + connector requests API + Purview labels in Compliance API,https://claude.com/changelog/ip-allowlist-api-beta,enterprise admin betas
+2026-12-09,Anthropic,Microsoft 365 connector write tools on by default,https://claude.com/changelog/microsoft-365-write-tools-turning-on,small feature change
+2026-12-09,OpenAI,Lab results + appointments in ChatGPT Health (Labcorp + Quest + Zocdoc),https://help.openai.com/en/articles/6825453-chatgpt-release-notes,feature of existing Health; US only
+2026-12-09,OpenAI,Codex CLI 0.175.0,https://learn.chatgpt.com/docs/changelog,point release (codex exec --cloud + plugin hooks)
+2026-12-09,Google,Gemini agent for businesses global expansion,https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/,enterprise expansion of existing product; minis in preview
+2026-12-09,Google,Google AI Ultra in eligible coding agents,https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/,30-day pilot + plan access change
+2026-12-09,Google,Gemini Notebook quality upgrade,https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/,model upgrade inside existing product
+2026-12-09,Midjourney,Midjourney website refresh,https://ashutoshai.com/ai-compass/2026/12/09/,shipped with V9; phased rollout of redesigned web UI + shared folders; small feature
+2026-12-09,SpaceXSI,Grok Build Desktop 3.33,https://grok.com/product/build/changelog#desktop-v3.33,Point release; more languages + chat search + synced chats
+2026-12-08,Anomaly,opencode-native 0.1.0-preview.1,https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1,Rust terminal client; marked preview and prerelease so it does not count
+2026-12-08,Perplexity,Security Teammates,https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates,security plugins for Teammates; Enterprise only
+2026-12-08,Anthropic,Workload Authorization Grant,https://claude.com/changelog/workload-authorization-grant-beta,beta; open standard
+2026-12-08,Anthropic,Centralized management,https://claude.com/changelog/centralized-management-is-generally-available,enterprise-only admin feature
+2026-12-08,Anthropic,Intuit QuickBooks in Claude,https://claude.com/changelog/intuit-quickbooks-in-claude,partner plugin; vertical package
+2026-12-08,Anthropic,Usage Policy + cyber safeguards for cryptanalysis,https://claude.com/changelog/cyber-safeguards-cryptanalysis,policy not a product
+2026-12-08,Anthropic,Cowork usage tags on third-party clouds + locked effort level in Claude Code,https://claude.com/changelog/lock-effort-level,admin features; beta
+2026-12-08,OpenAI,Email your dot,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small feature of dots; Pro + Business; Enterprise in preview (same as Texting your dot precedent)
+2026-12-08,OpenAI,Real Estate Agent in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,vertical plugin package
+2026-12-08,OpenAI,Daybreak access expansion,https://openai.com/index/vulnerability-response-with-ai/,trusted security orgs only; access expansion
+2026-12-08,Google,Gemini Notebook comics,https://blog.google/innovation-and-ai/products/gemini-notebook/comic/,small feature
+2026-12-08,Google,Managed Agents Dashboard in AI Studio,https://aistudio.google.com/docs/changelog,small dev feature
+2026-12-08,Google,Antigravity App v2.39.0,https://antigravity.google/changelog,small features (forking + personal API keys + sidebar)
+2026-12-08,Runway,Nano Banana 3 in Runway,https://runway.com/changelog,third-party model (Google) added to Runway paid plans; not a Runway launch; video https://youtu.be/ash4fgzWrQw
+2026-12-07,Nvidia,Nemotron-Labs-Sigma,https://blogs.nvidia.com/blog/neurips-open-models-research/,NeurIPS research roundup; 8B research model released ~2 weeks earlier (late Nov); too small
+2026-12-07,Open WebUI,Open WebUI v0.14.0,https://github.com/open-webui/open-webui/releases/tag/v0.14.0,minor version of a self-hosted chat UI (teams sharing + programmable Python automations + two-way CalDAV calendar sync + folder tasks + programmatic tool calling); no blog post as of Dec 11; matches past cuts of v0.12.0 and v0.13.0
+2026-12-07,Perplexity,Pre-built Teammates,https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster,31 ready-made Teammate roles on Computer; Max and Enterprise only; feature add to Teammates (launched Nov)
+2026-12-07,Pika,HappyWan on Pika,https://alphasignal.ai/news/pika-integrates-alibaba-s-happywan-to-generate-45-second-videos-in-one-shot,third-party Alibaba model added to Pika app + API (45s clips; native audio; free for Fancy subs through Dec 20); not a Pika product; exact add date unconfirmed on pika.art; listed on https://pika.art catalog
+2026-12-07,Anthropic,Claude Code for VS Code new look,https://claude.com/changelog/vs-code-new-look,redesign of existing extension
+2026-12-07,Anthropic,Plugins page on Enterprise + Claude Tag read-only GitHub,https://claude.com/changelog/plugins-page-on-enterprise-plans,wider access + small features
+2026-12-07,Google,Pomelli video formats,https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/,Labs experiment feature update
+2026-12-07,Meta,Muse in the EU,https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/,Regional expansion of Muse agent; 18+ across EU on iOS + Android + web + WhatsApp; glasses later
+2026-12-07,Meta,Scam Alert on WhatsApp,https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/,Small safety feature; on-device; rolling out in English-speaking countries; page does not say it uses AI
+2026-12-07,Runway,HappyWan and HappyWan Prime in Runway,https://runway.com/articles/how-to-use-happywan,third-party model (Alibaba) added on all plans + Dev API; not a Runway launch; video https://youtu.be/r7la6t59MWo
+2026-12-07,Runway,Meta Campaign Creation in Runway Ads Agent,https://runway.com/changelog,small feature for Runway Ads (launched Oct 27)
+2026-12-07,SpaceXSI,Multiplayer Cloud Agents (@Build in Slack + Teams + GitHub),https://cursor.com/changelog/multiplayer-slack,Feature update to cloud agents; team service accounts + per-user billing; GA + plans not stated
+2026-12-07,Suno,Suno Edit Lyrics,https://suno.com/release-notes/edit-lyrics,small feature; tagged Improvement; web only; new version sings revised words keeping melody + vocals; no YouTube video found
+2026-12-07,Suno,Suno Liner Notes + human-authored badge,https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem,future announcement only; due in the coming weeks; policy principles post; nothing live
+2026-12-06,OpenAI,OpenAI Java SDK 5.0,https://developers.openai.com/api/docs/changelog,SDK version bump
+2026-12-04,Freebuff,Best free AI coding agents posts (Dec 1-9),https://freebuff.com/blog,SEO comparison posts only; no product release
+2026-12-04,Anthropic,Inference hooks check uploaded files,https://claude.com/changelog/inference-hooks-check-uploaded-files,enterprise beta
+2026-12-04,Anthropic,Measuring model capabilities for pacing the frontier,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier,research
+2026-12-04,OpenAI,Composer predictions for ChatGPT Pro,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small feature out of beta; Pro only
+2026-12-04,OpenAI,Codex CLI 0.174.0,https://learn.chatgpt.com/docs/changelog,point release (codex --cloud + Agent Command Center task list)
+2026-12-04,OpenAI,Organization settings via Admin API,https://developers.openai.com/api/docs/changelog,small API feature
+2026-12-04,Runway,Meta Campaign & Ad Set Creation in Runway Ads,https://runway.com/changelog,small feature for Runway Ads
+2026-12-04,Runway,Asset Search,https://runway.com/changelog,small feature
+2026-12-04,SpaceXSI,Post-Quantum Upgrade Project template in Grok Build,https://grok.com/news/post-quantum-migration-with-grok-build,Use-case template + security agent updates + $1k credit offer for Teams + Enterprise; vertical package
+2026-12-03,Microsoft,MAI Transcribe 2.5,https://microsoft.ai/news/mai-transcribe-2-5/,Public preview only per https://techcommunity.microsoft.com/blog/-/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10/4578746 (Foundry + OpenRouter + Vercel); 4.5% avg WER on FLEURS 64 langs; $0.10/hr; no YouTube video found; 12-03 also taken
+2026-12-03,Perplexity,Code Mode in the Agent API,https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api,Agent API feature (high effort default from 2026-12-01 per docs.perplexity.ai/changelog); too small
+2026-12-03,Superhuman,Superhuman Assembly recap (Go SDK + partner agents),https://blog.superhuman.com/superhuman-assembly-2026/,recap post; Go SDK GA came with the Nov 19 Go expansion; partner agents rolling out over coming weeks; Go in Mail coming
+2026-12-03,Vercel,AI SDK 7.1,https://vercel.com/blog/ai-sdk-7-1,Monthly minor release; five new harness adapters + steering + batch + realtime audio but many parts experimental; AI SDK 7 already has a line
+2026-12-03,Anthropic,Terraform provider for Claude Platform,https://claude.com/changelog/manage-claude-platform-with-terraform,beta dev tool
+2026-12-03,Anthropic,Add connectors from your terminal,https://claude.com/changelog/add-connectors-from-your-terminal,small Claude Code feature (v2.1.335)
+2026-12-03,OpenAI,Tax Checkup in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,feature of Finances in ChatGPT (kept 2026-05-15); US Free + Go + Plus + Pro; estimates taxes owed or refund + tax breaks; no OpenAI post or video found
+2026-12-03,OpenAI,Edit plugins directly in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small feature
+2026-12-03,OpenAI,Health alerts (API platform),https://developers.openai.com/api/docs/changelog,small platform feature
+2026-12-03,Google,MedGemma 2,https://blog.google/innovation-and-ai/technology/health/medgemma-2/,niche vertical open model for health devs (26B MoE + E4B on Hugging Face + Model Garden); borderline; video https://youtu.be/aZBP6Ay8YX4 on Google for Developers Dec 3
+2026-12-03,Google,Pillowfort,https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/,Labs experiment; 7 countries + waitlist elsewhere
+2026-12-03,Google,Mid-conversation system instructions,https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/,API public preview
+2026-12-02,Superhuman,Agents in Superhuman Docs,https://blog.superhuman.com/introducing-agents-in-superhuman-docs/,beta only for Pro and Team/Business self-serve; Enterprise later
+2026-12-02,Anthropic,Claude via AWS AI Factories,https://claude.com/changelog/claude-via-aws-ai-factories,enterprise-only on-prem deployment
+2026-12-02,Anthropic,Claude Science moving into Claude,https://claude.com/changelog/claude-science-moving-into-claude,beta; consolidation of existing product
+2026-12-02,Anthropic,Sensitivity label blocking + mobile access controls,https://claude.com/changelog/sensitivity-label-blocking-generally-available,enterprise admin features
+2026-12-02,Anthropic,Joint statements on post-quantum cryptography (12-02) + cryptography advances with OpenAI (12-05),https://www.anthropic.com/news/joint-statement-cryptography,statements not products
+2026-12-02,OpenAI,Dots for Plus + Pro in EEA/UK/Switzerland + Activity view,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,wider access of existing product
+2026-12-02,OpenAI,Updated ChatGPT mobile experience,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,redesign gradually rolling out; Plus + Pro + Business
+2026-12-02,OpenAI,1Password in ChatGPT Work and dots,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small integration feature
+2026-12-02,OpenAI,Updated Salesforce workflows in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,beta; vertical workflows
+2026-12-02,OpenAI,OpenAI Go SDK 4.0,https://developers.openai.com/api/docs/changelog,SDK version bump
+2026-12-02,OpenAI,Codex CLI 0.173.0 + retiring GPT-5.6 Sol and Terra in Codex,https://learn.chatgpt.com/docs/changelog,point release + model retirement
+2026-12-02,SpaceXSI,Grok Bot connectors for small businesses,https://grok.com/news/grok-bot-small-business-connectors,New integrations only (QuickBooks + Gusto + Shopify + HubSpot + Google Ads etc); rolling out; GA + plans not stated
+2026-12-02,Suno,Remix the Holiday Classics,https://suno.com/release-notes/remix-holiday-classics;https://suno.com/blog/remix-the-holiday-classics-on-suno,seasonal content package that ships nothing new; 40+ public domain carols to remix with existing tools; all plans on iOS + Android + web; maker video https://youtu.be/FLAGKzbx_sg (2026-12-02)
+2026-12-01,Amazon,AWS Context,https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation,GA but enterprise data plumbing (context graphs for agents); not big enough for a day
+2026-12-01,Amazon,AWS Greenlight,https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents,preview only
+2026-12-01,Amazon,AWS Ops Agent,https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates,enterprise ops; several parts preview; GA status not stated on news brief
+2026-12-01,Nvidia,NVIDIA Nemotron 4 Super,https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries,announced only; expected early 2027
+2026-12-01,Nvidia,NVIDIA Nemotron 3.5 Decision,https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries,planned mid-December; not live yet; 8B agent decision model too small anyway
+2026-12-01,Nvidia,NVIDIA Alpamayo 2 Edge,https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries,live on Hugging Face but niche autonomous vehicle/robotics VLA model
+2026-12-01,Nvidia,NVIDIA CodonFM 5B,https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries,live via BioNeMo but niche biology model
+2026-12-01,Superhuman,Superhuman Tasks (Hoop acquisition),https://blog.superhuman.com/superhuman-acquires-hoop/,acquisition announced; Tasks is waitlist/early access only
+2026-12-01,Vercel,Vercel Sandbox Arm support,https://vercel.com/changelog/vercel-sandbox-now-supports-arm,Public beta; small platform feature (week of Nov 27 to Dec 4 per https://community.vercel.com/t/vercel-weekly-december-7-2026/1000000762)
+2026-12-01,Anthropic,Claude Design moved into Claude,https://claude.com/changelog/claude-design-has-moved-into-claude,consolidation; Docs + Slides + Design GA already logged 2026-10-08
+2026-12-01,Anthropic,Claude Managed Agents on Amazon Bedrock,https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock,beta; platform expansion
+2026-12-01,Anthropic,Claude auto-connect + GitHub link limits,https://claude.com/changelog/claude-auto-connect-is-generally-available,admin features
+2026-12-01,Anthropic,Claude Code v2.1.334 to v2.1.341,https://github.com/anthropics/claude-code/releases,point releases with small features through 12-09
+2026-12-01,OpenAI,Movies and showtimes in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small feature; US
+2026-12-01,OpenAI,Buy gift cards in ChatGPT,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,small feature; US web + desktop
+2026-12-01,Google,CellGemma,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/,research open model (Apache 2.0 on Hugging Face)
+2026-12-01,Google,December Android Drop (Gemini on Android Auto email + Ask Family Link + Gboard ASL),https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/,device feature drop; small features
+2026-12-01,Google,Google Photos video maker,https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/,small feature
+2026-12-01,SpaceXSI,Grok Build terminal 2.0.6 / 2.0.7 / 2.0.9 / 2.0.13 (Dec 1-5),https://grok.com/product/build/changelog,Patch releases after Nov 30 Grok Build 2.0
+2026-12-01,SpaceXSI,Grok Bot 1.6.0 / 1.7.0 / 1.9.0 / 1.10.0 (Dec 1-9),https://grok.com/product/bot/changelog,Incremental features (Pages comments + live data on Enterprise; routines; in-chat cart; hidden Bots)
 2026-11-30,Runway,Real-Time Interactive Video Generation,https://dl.acm.org/doi/full/10.1145/3829334.3849472,research paper
 2026-11-30,Amazon,Kiro Crew shared crews for teams,https://kiro.dev/blog/crew-for-teams/,Team-sharing feature of the August Kiro Crew (already ignored); GA status not stated; day 30 not empty
 2026-11-30,Amazon,AWS Quick updates (Quick Docs + industry catalog + voice mode),https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work,All preview or planned (Docs Dec preview; Sheets + Slides Jan 2027); nothing GA
